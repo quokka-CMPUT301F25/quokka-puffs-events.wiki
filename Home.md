@@ -49,3 +49,31 @@ Welcome to the quokka-puffs-events wiki!
 | * Allow User to create an account <br/> * Provides Guidlines for the app <br/> * Generate random id for a user <br/> * Send information to the Database |
 | Collaborators |
 | * Database <br/>|
+
+| AdminDashboardActivity |
+|------------|
+| Responsibilities |
+| * Display Navigation Buttons <br/> * Display Registered Events <br/> * Open correct fragment based on what button is clicked|
+| Collaborators |
+| * User <br/> * Database|
+
+| QRCodeCreator |
+|------------|
+| Responsibilities |
+| * Creates QR Code <br/>|
+| Collaborators |
+| * Event <br/> * Database|
+
+| AdminPhotoFrag |
+|------------|
+| Responsibilities |
+| * Update Photo Gallery <br /> * View All Photos|
+| Collaborators |
+| * Database <br /> * Photo|
+
+| AdminUserFrag |
+|------------|
+| Responsibilities |
+| * Update User Database <br /> * Removes Users <br /> * View User’s Information|
+| Collaborators |
+| * Database <br /> * User <br /> * Notif|
