@@ -1,8 +1,6 @@
-Welcome to the quokka-puffs-events wiki!
+Welcome to the quokka-puffs-events CRC Cards wiki page!
 
-# CRC Cards
-
-### CRC Card Outline
+# CRC Card Outline
 
 | Class Name |
 |------------|
@@ -11,9 +9,9 @@ Welcome to the quokka-puffs-events wiki!
 | Collaborators |
 | List Collaborators Here |
 
-## Model
+# Model
 
-## Controller
+# Controller
 
 | DashboardInterface |
 |------------|
@@ -108,4 +106,4 @@ Welcome to the quokka-puffs-events wiki!
 | Collaborators |
 | * Notif <br /> * Database |
 
-## View
+# View
