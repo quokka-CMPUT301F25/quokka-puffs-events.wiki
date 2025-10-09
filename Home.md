@@ -11,6 +11,8 @@ Welcome to the quokka-puffs-events wiki!
 | Collaborators |
 | List Collaborators Here |
 
+## Model
+
 ## Controller
 
 | DashboardInterface |
@@ -105,3 +107,5 @@ Welcome to the quokka-puffs-events wiki!
 | * Display notifications for events in which User signed up for |
 | Collaborators |
 | * Notif <br /> * Database |
+
+## View
