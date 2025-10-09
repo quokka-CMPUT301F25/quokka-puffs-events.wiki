@@ -11,6 +11,47 @@ Welcome to the quokka-puffs-events CRC Cards wiki page!
 
 # Model
 
+| User |
+|------------|
+| Responsibilities |
+| * Contains all necessary data needed for a user |
+| Collaborators |
+| * Database |
+
+| Event |
+|------------|
+| Responsibilities |
+| * Contains all necessary data needed for an event |
+| Collaborators |
+| * Database |
+| * User |
+| * QRCode |
+
+| Notif |
+|------------|
+| Responsibilities |
+| * Contains all data needed for a specific notification |
+| * Used for all messages/notifications to and from any user types |
+| Collaborators |
+| * Database |
+| * User |
+
+| QRCode |
+|------------|
+| Responsibilities |
+| * Contains all data needed for a QRCode to an event |
+| Collaborators |
+| * Database |
+
+| Database |
+|------------|
+| Responsibilities |
+| * Works as the entry point for the entire app to access and change the data classes |
+| * A singleton class that all data actions must be ran through |
+| * This class will allow the rest of the App to be database agnostic |
+| Collaborators |
+| * All Fragments and Activities |
+
 # Controller
 
 | DashboardInterface |
