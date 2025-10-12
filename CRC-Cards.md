@@ -142,3 +142,43 @@ Welcome to the quokka-puffs-events CRC Cards wiki page!
 | * Notif <br /> * Database |
 
 # View
+
+| AdminPhotoFragAdapter |
+|------------|
+| Responsibilities |
+| * Update Display <br /> *Provide fragment to AdminPhotoFrag |
+| Collaborators |
+| * AdminPhotoFrag |
+
+
+| AdminUserFragAdapter |
+|------------|
+| Responsibilities |
+| * Update Display <br /> *Provide fragment to AdminUserFrag |
+| Collaborators |
+| * AdminUserFrag |
+
+
+| SettingFragAdapter |
+|------------|
+| Responsibilities |
+| * Update Display <br /> *Provide fragment to SettingFrag |
+| Collaborators |
+| * SettingFrag |
+
+
+| EventListFragAdapter |
+|------------|
+| Responsibilities |
+| * Update Display <br /> *Provide fragment to EventListFrag |
+| Collaborators |
+| * EventListFrag |
+
+
+| InboxFragAdapter |
+|------------|
+| Responsibilities |
+| * Update Display <br /> *Provide fragment to InboxFrag |
+| Collaborators |
+| * InboxFrag |
+
