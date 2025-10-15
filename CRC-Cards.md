@@ -48,13 +48,6 @@ Welcome to the quokka-puffs-events CRC Cards wiki page!
 
 # Controller
 
-| DashboardInterface |
-|------------|
-| Responsibilities |
-| Store necessary methods for the 2 dashboards |
-| Collaborators |
-| * DashboardActivity <br/> * AdminDashboardActivity |
-
 | Authenticator |
 |------------|
 | Responsibilities |
