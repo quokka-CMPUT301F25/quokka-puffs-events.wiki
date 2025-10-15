@@ -5,7 +5,7 @@
 * Split features and ensure work is divided and people can start
     * Timeline on when certain things should be completed
 * Dropdown Type Idea for event view (making UI more friendly)
-# Style Guide
+### Style Guide
 
 variables: camelCase
 functions: CamelCase()
