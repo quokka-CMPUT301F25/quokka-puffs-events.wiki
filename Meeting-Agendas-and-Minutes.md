@@ -37,12 +37,12 @@ Collectively work on XML files
 
 Seth, Spencer, Reanna, Aaron (more emphasis) work on creating controllers and extensions
 
-##Style Guide
+# Style Guide
 
 variables: camelCase
 functions: CamelCase()
 
-**Documentation**
+### **Documentation**
 
 " JavaDoc --> Go through Lab6 slides to have a deeper understanding and consistency.
 Description
