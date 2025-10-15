@@ -7,7 +7,7 @@
 * Dropdown Type Idea for event view (making UI more friendly)
 ### Style Guide
 
-variables: camelCase
+variables: camelCase <br/>
 functions: CamelCase()
 
 ### **Documentation**
