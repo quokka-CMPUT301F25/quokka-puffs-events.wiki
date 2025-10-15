@@ -1,5 +1,5 @@
 # 15/10
-### Agenda
+## Agenda
 * Style guide decisions
 * Review expected completed date for issues
 * Split features and ensure work is divided and people can start
@@ -23,9 +23,7 @@ For sharing between finishing a method (i.e. say you can't finish at the moment 
 "what I've done: ...."
 @todo "..."
 
-# Minutes
-
-## **10/15/25**
+## Minutes
 
 ### Seth
 * Model
