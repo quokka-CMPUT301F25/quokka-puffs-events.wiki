@@ -25,7 +25,7 @@ For sharing between finishing a method (i.e. say you can't finish at the moment 
 
 # Minutes
 
-### **10/15/25**
+## **10/15/25**
 
 ### Seth
 * Model
