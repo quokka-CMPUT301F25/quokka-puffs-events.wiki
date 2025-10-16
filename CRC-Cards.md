@@ -1,14 +1,5 @@
 Welcome to the quokka-puffs-events CRC Cards wiki page!
 
-# CRC Card Outline
-
-| Class Name |
-|------------|
-| Responsibilities |
-| * List Responsibilities Here <br /> * Use `<br/>` To create new lines |
-| Collaborators |
-| List Collaborators Here |
-
 # Model
 
 | User |
