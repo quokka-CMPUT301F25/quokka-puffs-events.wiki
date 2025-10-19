@@ -63,6 +63,7 @@ Note: Red circles, mouse pointers, and similar will not be incorporated in the f
 ![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/ViewEventDetails.png)
 
 (US 01.05.04) => An entrant should be able to access how many people are on the waiting list
+
 (US 01.05.05) => An entrant should be able to access the guidelines for the lottery process.
 * Accessed from: User clicking details button on event
 * Details:
