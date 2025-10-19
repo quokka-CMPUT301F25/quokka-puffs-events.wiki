@@ -15,10 +15,23 @@ Note: Red circles, mouse pointers, and similar will not be incorporated in the f
 ***
 
 ![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/Loading.png)
+* Accessed from: User opening the app
+* Details:
+> * Displays app logo and name on screen as user loads into the app upon opening
 
 ![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/Login.png)
+* (US 01.07.01) => An entrant device should contain account information so that they do not need to sign in again when they open the app. 
+* Accessed from : User opening app (applies to both returning and new users)
+* Details:
+> * Authentication provided by firebase
+> * Provides added security so users can sign in with their email accounts
 
 ![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/Register.png)
+(US 01.02.01) => An entrant should be able to provide their own personal information such as name, email and an optional phone number in the app.
+* Accessed from: User joining app for the first time (Clicking the Register Button)
+* Details:
+> * Screen for new users to add necessary app details
+> * Users will enter their email, password, first and last name, birthday (MM/DD/YYYY) and (optional) phone number
 
 
 # ENTRANT/PARTICIPANT VIEW
@@ -36,9 +49,25 @@ Note: Red circles, mouse pointers, and similar will not be incorporated in the f
 
 ![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/DashBoardEventFragment.png)
 
+(US 01.02.03) => An entrant should have access to a history of events they have registered for, regardless of being selected or not.
+* Accessed from: User signing in / registering into the app 
+* Details:
+> * Screen for users to access all events they have signed up for
+> * Users are able to click into the details of the event
+> * Users are able to remove themselves from lottery pool before lottery process starts
+
+
 ### View Event Details
 
 ![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/ViewEventDetails.png)
+
+(US 01.05.04) => An entrant should be able to access how many people are on the waiting list
+(US 01.05.05) => An entrant should be able to access the guidelines for the lottery process.
+* Accessed from: User clicking details button on event
+* Details:
+> * Users can view the number of participants waiting for an event
+> * Users can read through guidelines for lottery process for an event
+> * Users are able to remove themselves from lottery pool before lottery process starts 
 
 ## Settings
 
