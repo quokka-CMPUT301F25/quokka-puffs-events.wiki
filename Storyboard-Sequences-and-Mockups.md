@@ -78,7 +78,6 @@ Note: Red circles, mouse pointers, and similar will not be incorporated in the f
 
 ![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/Settings.png)
 
-
 ### Edit Profile & Fragment
 
 ***
@@ -88,6 +87,19 @@ Note: Red circles, mouse pointers, and similar will not be incorporated in the f
 
 
 ![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/EditProfileFragment.png)
+
+
+(US 01.02.02) => As an entrant I want to update information such as name, email and contact information on my profile.
+
+(US 01.02.04) => As an entrant, I want to delete my profile if I no longer wish to use the app.
+
+(US 01.04.03) => As an entrant I want to opt out of receiving notifications from organizers and admins.
+
+* Accessed from: User clicking edit details button within the settings
+* Details:
+> * Users can update any of their details including name, email, phone number, DOB, and preference for notifications
+> * Users can chose to delete their entire account
+> * Users can chose if they would like to receive notifications from organizers and admins
 
 ## Event Dashboard
 
@@ -104,6 +116,18 @@ Note: Red circles, mouse pointers, and similar will not be incorporated in the f
 ![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/EventListFragment.png)
 
 
+(US 01.01.01) => As an entrant, I want to join the waiting list for a specific event
+
+(US 01.01.03) => As an entrant, I want to be able to see a list of events that I can join the waiting list for.
+
+(US 01.01.02) => As an entrant, I want to leave the waiting list for a specific event
+
+* Accessed from: User clicking on the events button on the navigation bar.
+* Details:
+> * Users can see events that they could sign up for
+> * Users can join the waiting list for events by pressing the "register" button
+> * Users can chose to opt out of an event they had registered for
+
 ## Event Filter
 
 ***
@@ -113,8 +137,17 @@ Note: Red circles, mouse pointers, and similar will not be incorporated in the f
 
 ![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/EventListFilter.png)
 
+
 ### Event Filter Fragment
 ![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/EventListFilterFragment.png)
+
+
+(US 01.01.04) => As an entrant, I want to filter events based on my interests and availability
+
+* Accessed from: User clicking on the filter button within the events dashboard.
+* Details:
+> * User can chose characteristics of events to filter for
+
 
 ## Notifications
 
