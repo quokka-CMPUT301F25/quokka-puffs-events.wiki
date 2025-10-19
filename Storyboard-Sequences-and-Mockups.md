@@ -224,6 +224,16 @@ Note: Red circles, mouse pointers, and similar will not be incorporated in the f
 
 ![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/AdminPage.png)
 
+(US 03.04.01) => As an administrator, I want to be able to browse events.
+
+(US 03.01.01) => As an administrator, I want to be able to remove events.
+
+* Accessed from: Admin clicking on the events navigation bar button.
+* Details:
+> * Admin can see all events currently on the app
+> * Admin can remove any events from the app by clicking the delete button
+> * Admin can see event details by pressing the "details" button
+
 ## Monitor All Users
 
 ***
@@ -231,6 +241,17 @@ Note: Red circles, mouse pointers, and similar will not be incorporated in the f
 
 ![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/AdminUserBrowse.png)
 
+(US 03.02.01) => As an administrator, I want to be able to remove profiles.
+
+(US 03.05.01) => As an administrator, I want to be able to browse profiles.
+
+(US 03.07.01) => As an administrator I want to remove organizers that violate app policy.
+
+* Accessed from: Admin clicking on the users navigation bar button.
+* Details:
+> * Admin can see all users currently saved on the app
+> * Admin can remove any user from the app by clicking the delete button
+> * Admin can view user details by pressing the "view" button
 
 ## Monitor All Photos
 
@@ -238,3 +259,12 @@ Note: Red circles, mouse pointers, and similar will not be incorporated in the f
 
 
 ![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/AdminPhotoBrowse.png)
+
+(US 03.03.01) => As an administrator, I want to be able to remove images.
+
+(US 03.06.01) => As an administrator, I want to be able to browse images that are uploaded so I can remove them if necessary.
+
+* Accessed from: Admin clicking on the photos navigation bar button.
+* Details:
+> * Admin can see all photos that have been uploaded
+> * Admin can remove any photo from the app by clicking the X button
