@@ -168,6 +168,15 @@ Note: Red circles, mouse pointers, and similar will not be incorporated in the f
 
 ![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/QRCodeDetails.png)
 
+(US 01.06.01) => As an entrant I want to view event details within the app by scanning the promotional QR code.
+
+(Us 01.06.02) => As an entrant I want to be able to sign up for an event from the event details.
+
+* Accessed from: User clicking on the plus icon in the navigation bar.
+* Details:
+> * User can scan a QR code to take them to the details page of an event.
+> * User can use that same details page to register for an event.
+
 # Organizer Views
 
 ***
@@ -205,6 +214,7 @@ Note: Red circles, mouse pointers, and similar will not be incorporated in the f
 
 ![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/ViewParticipantAndDraw.png)
 
+()
 
 ### View Participant Information
 ***
