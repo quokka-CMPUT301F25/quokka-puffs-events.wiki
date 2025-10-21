@@ -198,6 +198,8 @@ Note: Red circles, mouse pointers, and similar will not be incorporated in the f
 
 (US 02.02.01) => As an organizer I want to enable or disable the geolocation requirement for my event.
 
+(US 02.03.01) As an organizer I want to OPTIONALLY limit the number of entrants who can join my waiting list.
+
 * Accessed from: Organizer clicks on the plus icon in the navigation bar.
 * Details:
 > * Organizer can create an event for users to register for.
@@ -209,7 +211,13 @@ Note: Red circles, mouse pointers, and similar will not be incorporated in the f
 ***
 
 
-![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/EventSettings.png)
+![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/EventSettings.png)
+
+(US 02.05.02) => As an organizer I want to set the system to sample a specified number of attendees to register for the event.
+
+* Accessed from: Organizer clicks on details on an event they own.
+* Details:
+> * Organizer can click the Run Lottery button to sample a number of entrants from the waiting list
 
 ### Edit Event Details
 ***
@@ -217,6 +225,14 @@ Note: Red circles, mouse pointers, and similar will not be incorporated in the f
 
 ![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/EditEvent.png)
 
+(US 02.04.02) As an organizer I want to update an event poster to provide visual information to entrants. 
+
+* Accessed from: Organizer clicks on Change Details button in OrganizerEventDetails.
+* Details:
+> * Organizer can change the event date
+> * Organizer can change the event description 
+> * Organizer can change/add photos for the event
+> * Organizer can change/add a limit to the participants
 
 ### View Participants / Send Notifications / Draw / Make CSV
 
@@ -225,7 +241,33 @@ Note: Red circles, mouse pointers, and similar will not be incorporated in the f
 
 ![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/ViewParticipantAndDraw.png)
 
-()
+
+(US 02.07.01) => As an organizer I want to send notifications to all entrants on the waiting list
+
+(US 02.07.02) => As an organizer I want to send notifications to all selected entrants
+
+(US 02.07.03) => As an organizer I want to send a notification to all cancelled entrants
+
+(US 02.05.03) => As an organizer I want to be able to draw a replacement applicant from the pooling system when a previously selected applicant cancels or rejects the invitation.
+
+(US 02.06.01) => As an organizer I want to view a list of all chosen entrants who are invited to apply.
+
+(US 02.06.02) => As an organizer I want to see a list of all the cancelled entrants.
+
+(US 02.06.03) => As an organizer I want to see a final list of entrants who enrolled for the event.
+
+(US 02.06.04) => As an organizer I want to cancel entrants that did not sign up for the event
+
+(US 02.06.05) => As an organizer I want to export a final list of entrants who enrolled for the event in CSV format.
+
+(US 02.05.02) => As an organizer I want to set the system to sample a specified number of attendees to register for the event.
+
+* Accessed from: Organizer clicks on View participants button in OrganizerEventDetails.
+* Details:
+> * Organizer can see a list of all entrants as well as their status (i.e. Accepted, Pending, Cancelled, Rejected).
+> * Organizer can click the Draw button to redraw all of the entrants who rejected/cancelled the invitation.
+> * Organizer can click the CSV button to export the list of entrants into a CSV file.
+> * Organizer can click on a entrant to see their details.
 
 ### View Participant Information
 ***
@@ -233,7 +275,14 @@ Note: Red circles, mouse pointers, and similar will not be incorporated in the f
 
 ![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/ViewParticipiantInformation.png)
 
+US 02.02.02 As an organizer I want to see on a map where entrants joined my event waiting list from. 
 
+* Accessed from: Organizer clicks on a participant.
+* Details:
+> * Organizer can see a details about the participant such as
+>      * Name
+>      * Status
+>      * Location (If enabled in event details)
 
 # Admin View
 ***
