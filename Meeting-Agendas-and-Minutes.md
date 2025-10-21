@@ -57,6 +57,7 @@ Seth, Spencer, Reanna, Aaron (more emphasis) work on creating controllers and ex
 # 22/10
 ## Agenda
 * Peer Review Forms
+* Pointing and Laughing Event
 
 ## Minutes
 
