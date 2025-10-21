@@ -205,7 +205,7 @@ Note: Red circles, mouse pointers, and similar will not be incorporated in the f
 
 (US 02.01.01) => As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app.
 
-(US 02.01.02) => As an organizer, I want to set a registration period.
+(US 02.01.04) => As an organizer, I want to set a registration period.
 
 (US 02.02.01) => As an organizer I want to enable or disable the geolocation requirement for my event.
 
