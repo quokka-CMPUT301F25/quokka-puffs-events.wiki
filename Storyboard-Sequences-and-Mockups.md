@@ -36,7 +36,7 @@ Note: Red circles, mouse pointers, and similar will not be incorporated in the f
 > * Users will enter their email, password, first and last name, birthday (MM/DD/YYYY) and (optional) phone number
 
 
-# ENTRANT/PARTICIPANT VIEW
+# Entrant/Participant Views
 
 ## Dashboard
 
