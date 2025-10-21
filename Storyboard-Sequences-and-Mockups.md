@@ -6,7 +6,7 @@
 ***
 
 
-![alt](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/Quokka.png)
+![Storyboard Sequence](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/Quokka.png)
 Note: Red circles, mouse pointers, and similar will not be incorporated in the final design. Assume these objects to simulate user action / interaction with UI.
 
 ## Loading Screen & Login/Register
