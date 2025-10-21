@@ -245,6 +245,7 @@ Note: Red circles, mouse pointers, and similar will not be incorporated in the f
 > * Organizer can change the event description 
 > * Organizer can change/add photos for the event
 > * Organizer can change/add a limit to the participants
+> * Organizer can toggle to show entrant location
 
 ### View Participants / Send Notifications / Draw / Make CSV
 
