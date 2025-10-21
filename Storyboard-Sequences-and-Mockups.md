@@ -156,7 +156,19 @@ Note: Red circles, mouse pointers, and similar will not be incorporated in the f
 
 ![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/Notifications.png)
 
+(US 01.04.01) => As an entrant I want to receive notification when I am chosen to participate from the waiting list (when I "win" the lottery).
 
+(US 01.04.02) => As an entrant I want to receive notification of when I am not chosen on the app (when I "lose" the lottery).
+
+(US 01.05.02) => As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event.
+
+(US 01.05.03) => As an entrant I want to be able to decline an invitation when chosen to participate in an event.
+
+* Accessed from : User clicking on the notification navigation button.
+* Details:
+> * User can see all invitations from events that they had joined
+> * User can chose to accept or decline and invitations that they receive
+> * User can see if they have not been chosen for an event because of a notification
 
 ## QRCode Scan / Joining Event Through QR code
 
