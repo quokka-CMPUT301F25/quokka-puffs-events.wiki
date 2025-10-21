@@ -6,7 +6,7 @@
 ***
 
 
-![Storyboard Sequence](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/Quokka.png)
+![Storyboard Sequence](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/Quokka_Storyboard.png)
 Note: Red circles, mouse pointers, and similar will not be incorporated in the final design. Assume these objects to simulate user action / interaction with UI.
 
 ## Loading Screen & Login/Register
@@ -246,12 +246,14 @@ Note: Red circles, mouse pointers, and similar will not be incorporated in the f
 > * Organizer can change/add a limit to the participants
 > * Organizer can toggle to show entrant location
 
-### View Participants / Send Notifications / Draw / Make CSV
+### View Participants / View Final Participants / Send Notifications / Draw / Make CSV
 
 ***
 
 
 ![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/ViewParticipantAndDraw.png)
+
+![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/ViewFinalParticipants.png)
 
 
 (US 02.07.01) => As an organizer I want to send notifications to all entrants on the waiting list
