@@ -1,4 +1,4 @@
-# Table Of contents
+# Table Of Contents
 
 
 ## Overview
@@ -192,6 +192,17 @@ Note: Red circles, mouse pointers, and similar will not be incorporated in the f
 
 ![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/MakeAnEventFragment.png)
 
+(US 02.01.01) => As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app.
+
+(US 02.01.02) => As an organizer, I want to set a registration period.
+
+(US 02.02.01) => As an organizer I want to enable or disable the geolocation requirement for my event.
+
+* Accessed from: Organizer clicks on the plus icon in the navigation bar.
+* Details:
+> * Organizer can create an event for users to register for.
+> * Organizer can set when the registration period for an event opens and closes.
+> * Organizer can enable or disable the geolocation requirements for the event.
 
 ## Event Settings / Intractable
 
