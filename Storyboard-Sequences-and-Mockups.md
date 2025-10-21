@@ -350,3 +350,17 @@ US 02.02.02 As an organizer I want to see on a map where entrants joined my even
 * Details:
 > * Admin can see all photos that have been uploaded
 > * Admin can remove any photo from the app by clicking the X button
+
+## Monitor All Notifications
+
+***
+
+
+![alt](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/AdminNotificationBrowse.png)
+
+(US 03.08.01) => As an administrator, I want to review logs of all notifications sent to entrants by organizers.
+
+* Accessed from: Admin clicking on the notification navigation bar button.
+* Details:
+>* Admin can view all notifications sent to entrants by organizers.
+
