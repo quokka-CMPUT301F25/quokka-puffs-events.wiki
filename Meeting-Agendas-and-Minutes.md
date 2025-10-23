@@ -62,3 +62,17 @@ Seth, Spencer, Reanna, Aaron (more emphasis) work on creating controllers and ex
 ## Minutes
 
 ### Notes:
+finish 23 user stories by part 3 deadline
+backend system should work, ui is stable
+if new features are added docuentation should be updated
+lots of comments in code
+test cases:
+do test cases match user stories
+start early on test cases
+backlog:
+make sure its up to date
+add a scrum / weekly breakdown of who does what - keep jobs fair
+ORGANIZED AND CLEAN GIT LOGS
+ask ta for demo info
+Handing GeoLocation:
+no specific requirements its up to us
