@@ -39,14 +39,6 @@ Welcome to the quokka-puffs-events CRC Cards wiki page!
 
 # Controller
 
-| Authenticator |
-|------------|
-| Responsibilities |
-| * Ensures User Exists <br/> * Ensures that the password is correct for the specified Username <br/> * Ensures no 2 usernames are the same |
-| Collaborators |
-| * LoginActivity <br/> * Database |
-
-
 | DashboardActivity |
 |------------|
 | Responsibilities |
