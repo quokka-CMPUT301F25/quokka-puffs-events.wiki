@@ -1,7 +1,7 @@
-# Complete User Stories
+## Complete User Stories
 1. 
 
-# In Progress User Stories
+## In Progress User Stories
 1. US 01.01.01 As an entrant, I want to join the waiting list for a specific event
 
 2. US 01.01.02 As an entrant, I want to leave the waiting list for a specific event
