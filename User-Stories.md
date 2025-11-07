@@ -13,9 +13,9 @@
 
 8. US 01.02.04 As an entrant, I want to delete my profile if I no longer wish to use the app.
 
-> 11. US 01.04.03 As an entrant I want to opt out of receiving notifications from organizers and admins
+> (Untested) 11. US 01.04.03 As an entrant I want to opt out of receiving notifications from organizers and admins
 
-> 12. US 01.05.01 As an entrant I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up.
+> (Untested) 12. US 01.05.01 As an entrant I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up.
 
 13. US 01.05.02 As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event.
 
