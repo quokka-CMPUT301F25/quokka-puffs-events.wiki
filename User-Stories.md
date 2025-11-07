@@ -53,7 +53,7 @@
 
 
 ## In Progress User Stories
-4. US 01.01.04 As an entrant, I want to filter events based on my interests and availability.
+1. US 01.01.04 As an entrant, I want to filter events based on my interests and availability.
 
 15. US 01.05.04 As an entrant, I want to know how many total entrants are on the waiting list for an event.
 
