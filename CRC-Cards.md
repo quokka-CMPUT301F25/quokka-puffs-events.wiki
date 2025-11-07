@@ -154,7 +154,7 @@ Welcome to the quokka-puffs-events CRC Cards wiki page!
 | RegisterActivity |
 |------------|
 | Responsibilities |
-| * Allow User to create an account <br/> * Provides Guidelines for the app <br/> * Generate random id for a user <br/> * Send information to the Database |
+| * Allow User to create an account <br/> * Send new account information to the Database |
 | Collaborators |
 | * Database <br/>|
 
@@ -191,28 +191,28 @@ Welcome to the quokka-puffs-events CRC Cards wiki page!
 | AdminPhotoFragAdapter |
 |------------|
 | Responsibilities |
-| * Update Display <br /> *Provide fragment to AdminPhotoFrag |
+| * Update Display <br /> * Provide fragment to AdminPhotoFrag |
 | Collaborators |
 | * AdminPhotoFrag |
 
 | AdminUserFragAdapter |
 |------------|
 | Responsibilities |
-| * Update Display <br /> *Provide fragment to AdminUserFrag |
+| * Update Display <br /> * Provide fragment to AdminUserFrag |
 | Collaborators |
 | * AdminUserFrag |
 
 | EventListFragAdapter |
 |------------|
 | Responsibilities |
-| * Update Display <br /> *Provide fragment to EventListFrag |
+| * Update Display <br /> * Provide fragment to EventListFrag |
 | Collaborators |
 | * EventListFrag |
 
 | InboxFragAdapter |
 |------------|
 | Responsibilities |
-| * Update Display <br /> *Provide fragment to InboxFrag |
+| * Update Display <br /> * Provide fragment to InboxFrag |
 | Collaborators |
 | * InboxFrag |
 
@@ -226,7 +226,7 @@ Welcome to the quokka-puffs-events CRC Cards wiki page!
 | SettingFragAdapter |
 |------------|
 | Responsibilities |
-| * Update Display <br /> *Provide fragment to SettingFrag |
+| * Update Display <br /> * Provide fragment to SettingFrag |
 | Collaborators |
 | * SettingFrag |
 
