@@ -13,6 +13,10 @@
 
 8. US 01.02.04 As an entrant, I want to delete my profile if I no longer wish to use the app.
 
+9. US 01.04.01 As an entrant I want to receive notification when I am chosen to participate from the waiting list (when I "win" the lottery)
+
+10. US 01.04.02 As an entrant I want to receive notification of when I am not chosen on the app (when I "lose" the lottery)
+
 > (Untested) 11. US 01.04.03 As an entrant I want to opt out of receiving notifications from organizers and admins
 
 > (Untested) 12. US 01.05.01 As an entrant I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up.
@@ -27,9 +31,13 @@
 
 25. US 02.03.01 As an organizer I want to OPTIONALLY limit the number of entrants who can join my waiting list.
 
+28. US 02.05.01 As an organizer I want to send a notification to chosen entrants to sign up for events.
+
 29. US 02.05.02 As an organizer I want to set the system to sample a specified number of attendees to register for the event.
 
 30. US 02.05.03 As an organizer I want to be able to draw a replacement applicant from the pooling system when a previously selected applicant cancels or rejects the invitation.
+
+37. US 02.07.02 As an organizer I want to send notifications to all selected entrants
 
 39. US 03.01.01 As an administrator, I want to be able to remove events.
 
@@ -46,10 +54,6 @@
 
 ## In Progress User Stories
 4. US 01.01.04 As an entrant, I want to filter events based on my interests and availability.
-
-9. US 01.04.01 As an entrant I want to receive notification when I am chosen to participate from the waiting list (when I "win" the lottery)
-
-10. US 01.04.02 As an entrant I want to receive notification of when I am not chosen on the app (when I "lose" the lottery)
 
 15. US 01.05.04 As an entrant, I want to know how many total entrants are on the waiting list for an event.
 
@@ -71,8 +75,6 @@
 
 27. US 02.04.02 As an organizer I want to update an event poster to provide visual information to entrants.
 
-28. US 02.05.01 As an organizer I want to send a notification to chosen entrants to sign up for events.
-
 31. US 02.06.01 As an organizer I want to view a list of all chosen entrants who are invited to apply.
 
 32. US 02.06.02 As an organizer I want to see a list of all the cancelled entrants.
@@ -84,8 +86,6 @@
 35. US 02.06.05 As an organizer I want to export a final list of entrants who enrolled for the event in CSV format.
 
 36. US 02.07.01 As an organizer I want to send notifications to all entrants on the waiting list
-
-37. US 02.07.02 As an organizer I want to send notifications to all selected entrants
 
 38. US 02.07.03 As an organizer I want to send a notification to all cancelled entrants
 
