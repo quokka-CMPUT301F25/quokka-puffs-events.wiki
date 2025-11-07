@@ -202,4 +202,9 @@ Welcome to the quokka-puffs-events CRC Cards wiki page!
 | Collaborators |
 | * SettingFrag |
 
-
+| LoadingActivity |
+|------------|
+| Responsibilities |
+| * Shows loading screen when user waits to enter app |
+| Collaborators |
+| * LoginActivity |
