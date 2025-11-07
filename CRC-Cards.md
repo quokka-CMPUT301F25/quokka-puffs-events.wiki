@@ -14,7 +14,7 @@ Welcome to the quokka-puffs-events CRC Cards wiki page!
 | Responsibilities |
 | * Contains all necessary data needed for an event |
 | Collaborators |
-| * Database <br/> * User <br/> * QRCode |
+| * Database <br/> * User|
 
 | Notif |
 |------------|
@@ -38,13 +38,6 @@ Welcome to the quokka-puffs-events CRC Cards wiki page!
 | * Display Navigation Buttons <br/> * Display Registered Users <br/> * Open correct fragment based on which button is clicked |
 | Collaborators |
 | * AdminPhotoFragment <br/> * AdminEventFragment <br/> * AdminUserFragment <br/> * AdminNotificationFragment <br/> * SettingFragment <br/> * Database|
-
-| AdminDashboardActivity |
-|------------|
-| Responsibilities |
-| * Display Navigation Buttons <br/> * Display Registered Events <br/> * Open correct fragment based on what button is clicked |
-| Collaborators |
-| * User <br/> * Database |
 
 | AdminEventFragment |
 |------------|
@@ -73,13 +66,6 @@ Welcome to the quokka-puffs-events CRC Cards wiki page!
 | * Update User Database <br /> * Removes Users <br /> * View User’s Information |
 | Collaborators |
 | * Database <br /> * User <br /> * Notif <br /> * AdminUserFragAdapter|
-
-| Authenticator |
-|------------|
-| Responsibilities |
-| * Authenticates User |
-| Collaborators |
-| * Database <br /> * User <br /> * LoginActivity <br /> * RegisterActivity|
 
 | ChangeProfileSettings |
 |------------|
@@ -119,9 +105,9 @@ Welcome to the quokka-puffs-events CRC Cards wiki page!
 | LoginActivity |
 |------------|
 | Responsibilities |
-| * Allows User to input login information <br/> * Sends Information to the Authenticator |
+| * Allows User to input login information |
 | Collaborators |
-| * Authenticator <br/> * Database |
+| * Database |
 
 | NotificationFragment |
 |------------|
@@ -136,13 +122,6 @@ Welcome to the quokka-puffs-events CRC Cards wiki page!
 | * Allow User to run lottery system on an event |
 | Collaborators |
 | * Database <br /> * Event|
-
-| QRCodeCreator |
-|------------|
-| Responsibilities |
-| * Creates QR Code <br/> |
-| Collaborators |
-| * Event <br/> * Database |
 
 | QRCodeFragment |
 |------------|
@@ -200,21 +179,14 @@ Welcome to the quokka-puffs-events CRC Cards wiki page!
 | Responsibilities |
 | * Update Display <br /> * Provide fragment to AdminUserFrag |
 | Collaborators |
-| * AdminUserFrag |
+| * AdminUserFragment |
 
 | EventListFragAdapter |
 |------------|
 | Responsibilities |
 | * Update Display <br /> * Provide fragment to EventListFrag |
 | Collaborators |
-| * EventListFrag |
-
-| InboxFragAdapter |
-|------------|
-| Responsibilities |
-| * Update Display <br /> * Provide fragment to InboxFrag |
-| Collaborators |
-| * InboxFrag |
+| * EntrantEventDetailsFragment <br /> * AdminActivity <br /> * DashboardActivity |
 
 | NotificationArrayAdapter |
 |------------|
