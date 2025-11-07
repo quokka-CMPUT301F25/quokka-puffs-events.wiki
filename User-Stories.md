@@ -21,9 +21,9 @@
 
 > (Untested) 11. US 01.05.01 As an entrant I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up.
 
-12. US 01.05.02 As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event.
+12. US 01.05.02 As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event. (Tested)
 
-13. US 01.05.03 As an entrant I want to be able to decline an invitation when chosen to participate in an event.
+13. US 01.05.03 As an entrant I want to be able to decline an invitation when chosen to participate in an event. (Tested)
 
 14. US 01.07.01 As an entrant, I want to be identified by my device, so that I don't have to use a username and password. (Testing)
 
