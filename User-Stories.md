@@ -39,6 +39,10 @@
 
 43. US 03.05.01 As an administrator, I want to be able to browse profiles.
 
+45. US 03.07.01 As an administrator I want to remove organizers that violate app policy.
+
+46. US 03.08.01 As an administrator, I want to review logs of all notifications sent to entrants by organizers.
+
 
 ## In Progress User Stories
 4. US 01.01.04 As an entrant, I want to filter events based on my interests and availability.
