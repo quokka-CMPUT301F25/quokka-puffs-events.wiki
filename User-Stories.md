@@ -29,7 +29,7 @@
 
 15. US 02.01.04 As an organizer, I want to set a registration period.
 
-16. US 02.03.01 As an organizer I want to OPTIONALLY limit the number of entrants who can join my waiting list.
+16. US 02.03.01 As an organizer I want to OPTIONALLY limit the number of entrants who can join my waiting list. (In-progress KYLE)
 
 17. US 02.05.01 As an organizer I want to send a notification to chosen entrants to sign up for events.
 
@@ -39,7 +39,7 @@
 
 20. US 02.07.02 As an organizer I want to send notifications to all selected entrants
 
-21. US 03.01.01 As an administrator, I want to be able to remove events. (In-Progress - KYLE)
+21. US 03.01.01 As an administrator, I want to be able to remove events. (In-Progress - KYLE --> Aaron)
 
 22. US 03.02.01 As an administrator, I want to be able to remove profiles. (Tested) Kyle
 
