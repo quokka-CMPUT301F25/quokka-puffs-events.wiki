@@ -13,7 +13,7 @@
 
 7. US 01.02.04 As an entrant, I want to delete my profile if I no longer wish to use the app. (Tested)
 
-8. US 01.04.01 As an entrant I want to receive notification when I am chosen to participate from the waiting list (when I "win" the lottery)
+8. US 01.04.01 As an entrant I want to receive notification when I am chosen to participate from the waiting list (when I "win" the lottery) (In Progress Testing)
 
 9. US 01.04.02 As an entrant I want to receive notification of when I am not chosen on the app (when I "lose" the lottery)
 
@@ -25,7 +25,7 @@
 
 13. US 01.05.03 As an entrant I want to be able to decline an invitation when chosen to participate in an event.
 
-14. US 01.07.01 As an entrant, I want to be identified by my device, so that I don't have to use a username and password. (In Progress Testing)
+14. US 01.07.01 As an entrant, I want to be identified by my device, so that I don't have to use a username and password. (Testing)
 
 15. US 02.01.04 As an organizer, I want to set a registration period.
 
