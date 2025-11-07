@@ -27,9 +27,9 @@
 
 14. US 01.07.01 As an entrant, I want to be identified by my device, so that I don't have to use a username and password. (Tested)
 
-15. US 02.01.04 As an organizer, I want to set a registration period.
+15. US 02.01.04 As an organizer, I want to set a registration period. (TESTED)
 
-16. US 02.03.01 As an organizer I want to OPTIONALLY limit the number of entrants who can join my waiting list. (In-progress KYLE)
+16. US 02.03.01 As an organizer I want to OPTIONALLY limit the number of entrants who can join my waiting list. (TESTED)
 
 17. US 02.05.01 As an organizer I want to send a notification to chosen entrants to sign up for events.
 
