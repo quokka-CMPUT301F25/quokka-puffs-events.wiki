@@ -25,7 +25,7 @@
 
 13. US 01.05.03 As an entrant I want to be able to decline an invitation when chosen to participate in an event.
 
-14. US 01.07.01 As an entrant, I want to be identified by my device, so that I don't have to use a username and password.
+14. US 01.07.01 As an entrant, I want to be identified by my device, so that I don't have to use a username and password. (In Progress Testing)
 
 15. US 02.01.04 As an organizer, I want to set a registration period.
 
