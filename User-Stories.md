@@ -7,7 +7,7 @@
 
 4. US 01.02.01 As an entrant, I want to provide my personal information such as name, email and optional phone number in the app
 
-5. US 01.02.02 As an entrant I want to update information such as name, email and contact information on my profile
+5. US 01.02.02 As an entrant I want to update information such as name, email and contact information on my profile (tested)
 
 6. US 01.02.03 As an entrant, I want to have a history of events I have registered for, whether I was selected or not.
 
