@@ -39,7 +39,7 @@
 
 20. US 02.07.02 As an organizer I want to send notifications to all selected entrants (In Progress Testing)
 
-21. US 03.01.01 As an administrator, I want to be able to remove events. (In-Progress - KYLE --> Aaron)
+21. US 03.01.01 As an administrator, I want to be able to remove events. (TESTED)
 
 22. US 03.02.01 As an administrator, I want to be able to remove profiles. (Tested) Kyle
 
