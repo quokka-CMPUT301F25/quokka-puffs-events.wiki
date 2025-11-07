@@ -25,7 +25,7 @@
 
 21. US 02.01.04 As an organizer, I want to set a registration period.
 
-> 25. US 02.03.01 As an organizer I want to OPTIONALLY limit the number of entrants who can join my waiting list.
+25. US 02.03.01 As an organizer I want to OPTIONALLY limit the number of entrants who can join my waiting list.
 
 29. US 02.05.02 As an organizer I want to set the system to sample a specified number of attendees to register for the event.
 
