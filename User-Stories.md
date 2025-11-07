@@ -33,7 +33,7 @@
 
 17. US 02.05.01 As an organizer I want to send a notification to chosen entrants to sign up for events.
 
-18. US 02.05.02 As an organizer I want to set the system to sample a specified number of attendees to register for the event.
+18. US 02.05.02 As an organizer I want to set the system to sample a specified number of attendees to register for the event. (Tested)
 
 19. US 02.05.03 As an organizer I want to be able to draw a replacement applicant from the pooling system when a previously selected applicant cancels or rejects the invitation.
 
