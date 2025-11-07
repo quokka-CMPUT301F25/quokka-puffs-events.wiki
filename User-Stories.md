@@ -39,9 +39,9 @@
 
 20. US 02.07.02 As an organizer I want to send notifications to all selected entrants
 
-21. US 03.01.01 As an administrator, I want to be able to remove events.
+21. US 03.01.01 As an administrator, I want to be able to remove events. (In-Progress - KYLE)
 
-22. US 03.02.01 As an administrator, I want to be able to remove profiles.
+22. US 03.02.01 As an administrator, I want to be able to remove profiles. (In-Progress - KYLE)
 
 23. US 03.04.01 As an administrator, I want to be able to browse events. (Tested)
 
