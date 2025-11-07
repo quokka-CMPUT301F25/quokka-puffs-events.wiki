@@ -9,7 +9,7 @@
 
 5. US 01.02.02 As an entrant I want to update information such as name, email and contact information on my profile (Tested)
 
-6. US 01.02.03 As an entrant, I want to have a history of events I have registered for, whether I was selected or not.
+6. US 01.02.03 As an entrant, I want to have a history of events I have registered for, whether I was selected or not. -Aaron
 
 7. US 01.02.04 As an entrant, I want to delete my profile if I no longer wish to use the app. (Tested)
 
@@ -21,7 +21,7 @@
 
 > (Untested) 11. US 01.05.01 As an entrant I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up.
 
-12. US 01.05.02 As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event. (In Progress Testing)
+12. US 01.05.02 As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event.
 
 13. US 01.05.03 As an entrant I want to be able to decline an invitation when chosen to participate in an event.
 
