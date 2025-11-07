@@ -11,7 +11,7 @@
 
 6. US 01.02.03 As an entrant, I want to have a history of events I have registered for, whether I was selected or not.
 
-7. US 01.02.04 As an entrant, I want to delete my profile if I no longer wish to use the app.
+7. US 01.02.04 As an entrant, I want to delete my profile if I no longer wish to use the app. (In Progress Testing)
 
 8. US 01.04.01 As an entrant I want to receive notification when I am chosen to participate from the waiting list (when I "win" the lottery)
 
