@@ -52,42 +52,42 @@
 26. US 03.08.01 As an administrator, I want to review logs of all notifications sent to entrants by organizers. (Tested)
 
 ## In Progress User Stories
-1. US 01.01.04 As an entrant, I want to filter events based on my interests and availability.
+1. US 01.01.04 As an entrant, I want to filter events based on my interests and availability. (Ki)
 
-2. US 01.05.04 As an entrant, I want to know how many total entrants are on the waiting list for an event.
+2. US 01.05.04 As an entrant, I want to know how many total entrants are on the waiting list for an event. (Ky)
 
-3. US 01.05.05 As an entrant, I want to be informed about the criteria or guidelines for the lottery selection process.
+3. US 01.05.05 As an entrant, I want to be informed about the criteria or guidelines for the lottery selection process. (Semi-Done)
 
-4. US 01.06.01 As an entrant I want to view event details within the app by scanning the promotional QR code.
+4. US 01.06.01 As an entrant I want to view event details within the app by scanning the promotional QR code. (Se)
 
-5. US 01.06.02 As an entrant I want to be able to be sign up for an event by from the event details.
+5. US 01.06.02 As an entrant I want to be able to be sign up for an event by from the event details. (Semi-Done)(Aa, Se)
 
-6. US 02.01.01 As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app.
+6. US 02.01.01 As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app. (Se)
 
-7. US 02.02.01 As an organizer I want to view the list of entrants who joined my event waiting list
+7. US 02.02.01 As an organizer I want to view the list of entrants who joined my event waiting list (Ky)
 
-8. US 02.02.02 As an organizer I want to see on a map where entrants joined my event waiting list from.
+8. US 02.02.02 As an organizer I want to see on a map where entrants joined my event waiting list from. (Ky) (Se, Aa)
 
-9. US 02.02.03 As an organizer I want to enable or disable the geolocation requirement for my event.
+9. US 02.02.03 As an organizer I want to enable or disable the geolocation requirement for my event. (Semi-Done: Needs confirmation)
 
-10. US 02.04.01 As an organizer I want to upload an event poster to the event details page to provide visual information to entrants.
+10. US 02.04.01 As an organizer I want to upload an event poster to the event details page to provide visual information to entrants. (Re)
 
-11. US 02.04.02 As an organizer I want to update an event poster to provide visual information to entrants.
+11. US 02.04.02 As an organizer I want to update an event poster to provide visual information to entrants. (Ky)
 
-12. US 02.06.01 As an organizer I want to view a list of all chosen entrants who are invited to apply.
+12. US 02.06.01 As an organizer I want to view a list of all chosen entrants who are invited to apply. (Ky)
 
-13. US 02.06.02 As an organizer I want to see a list of all the cancelled entrants.
+13. US 02.06.02 As an organizer I want to see a list of all the cancelled entrants. (Ky)
 
-14. US 02.06.03 As an organizer I want to see a final list of entrants who enrolled for the event.
+14. US 02.06.03 As an organizer I want to see a final list of entrants who enrolled for the event. (Ky)
 
-15. US 02.06.04 As an organizer I want to cancel entrants that did not sign up for the event
+15. US 02.06.04 As an organizer I want to cancel entrants that did not sign up for the event (Ky, Se)
 
-16. US 02.06.05 As an organizer I want to export a final list of entrants who enrolled for the event in CSV format.
+16. US 02.06.05 As an organizer I want to export a final list of entrants who enrolled for the event in CSV format. (Se, Aa, Ki)
 
-17. US 02.07.01 As an organizer I want to send notifications to all entrants on the waiting list
+17. US 02.07.01 As an organizer I want to send notifications to all entrants on the waiting list (Aa)
 
-18. US 02.07.03 As an organizer I want to send a notification to all cancelled entrants
+18. US 02.07.03 As an organizer I want to send a notification to all cancelled entrants (Aa)
 
-19. US 03.03.01 As an administrator, I want to be able to remove images.
+19. US 03.03.01 As an administrator, I want to be able to remove images. (Ki)
 
-20. US 03.06.01 As an administrator, I want to be able to browse images that are uploaded so I can remove them if necessary.
+20. US 03.06.01 As an administrator, I want to be able to browse images that are uploaded so I can remove them if necessary. (Ki)
