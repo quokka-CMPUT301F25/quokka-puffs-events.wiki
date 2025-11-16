@@ -51,10 +51,19 @@
 
 26. US 03.08.01 As an administrator, I want to review logs of all notifications sent to entrants by organizers. (Tested)
 
-## In Progress User Stories
-1. US 01.01.04 As an entrant, I want to filter events based on my interests and availability. (Ki)
+
+12. US 02.06.01 As an organizer I want to view a list of all chosen entrants who are invited to apply. (Ky, Re)
+
+13. US 02.06.02 As an organizer I want to see a list of all the cancelled entrants. (Ky, Re)
+
+14. US 02.06.03 As an organizer I want to see a final list of entrants who enrolled for the event. (Ky, Re)
 
 2. US 01.05.04 As an entrant, I want to know how many total entrants are on the waiting list for an event. (Ky)
+
+7. US 02.02.01 As an organizer I want to view the list of entrants who joined my event waiting list (Ky, Re)
+
+## In Progress User Stories
+1. US 01.01.04 As an entrant, I want to filter events based on my interests and availability. (Ki)
 
 3. US 01.05.05 As an entrant, I want to be informed about the criteria or guidelines for the lottery selection process. (Semi-Done)
 
@@ -64,8 +73,6 @@
 
 6. US 02.01.01 As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app. (Se)
 
-7. US 02.02.01 As an organizer I want to view the list of entrants who joined my event waiting list (Ky, Re)
-
 8. US 02.02.02 As an organizer I want to see on a map where entrants joined my event waiting list from. (Ky) (Se, Aa)
 
 9. US 02.02.03 As an organizer I want to enable or disable the geolocation requirement for my event. (Semi-Done: Needs confirmation)
@@ -74,11 +81,6 @@
 
 11. US 02.04.02 As an organizer I want to update an event poster to provide visual information to entrants. (Ky, Re)
 
-12. US 02.06.01 As an organizer I want to view a list of all chosen entrants who are invited to apply. (Ky, Re)
-
-13. US 02.06.02 As an organizer I want to see a list of all the cancelled entrants. (Ky, Re)
-
-14. US 02.06.03 As an organizer I want to see a final list of entrants who enrolled for the event. (Ky, Re)
 
 15. US 02.06.04 As an organizer I want to cancel entrants that did not sign up for the event (Ky, Se)
 
