@@ -27,6 +27,10 @@
 
 14. US 01.07.01 As an entrant, I want to be identified by my device, so that I don't have to use a username and password. (Tested)
 
+4. US 01.06.01 As an entrant I want to view event details within the app by scanning the promotional QR code. (Untested)
+
+6. US 02.01.01 As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app. (Untested)
+
 15. US 02.01.04 As an organizer, I want to set a registration period. (Tested)
 
 16. US 02.03.01 As an organizer I want to OPTIONALLY limit the number of entrants who can join my waiting list. (Tested)
@@ -68,11 +72,7 @@
 
 3. US 01.05.05 As an entrant, I want to be informed about the criteria or guidelines for the lottery selection process. (Semi-Done)
 
-4. US 01.06.01 As an entrant I want to view event details within the app by scanning the promotional QR code. (Se)
-
 5. US 01.06.02 As an entrant I want to be able to be sign up for an event by from the event details. (Semi-Done)(Aa, Se)
-
-6. US 02.01.01 As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app. (Se)
 
 8. US 02.02.02 As an organizer I want to see on a map where entrants joined my event waiting list from. (Ky) (Se, Aa)
 
