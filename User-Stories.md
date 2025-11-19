@@ -51,7 +51,6 @@
 
 26. US 03.08.01 As an administrator, I want to review logs of all notifications sent to entrants by organizers. (Tested)
 
-
 12. US 02.06.01 As an organizer I want to view a list of all chosen entrants who are invited to apply. (Ky, Re)
 
 13. US 02.06.02 As an organizer I want to see a list of all the cancelled entrants. (Ky, Re)
@@ -61,6 +60,8 @@
 2. US 01.05.04 As an entrant, I want to know how many total entrants are on the waiting list for an event. (Ky)
 
 7. US 02.02.01 As an organizer I want to view the list of entrants who joined my event waiting list (Ky, Re)
+
+10. US 02.04.01 As an organizer I want to upload an event poster to the event details page to provide visual information to entrants. (Re)
 
 ## In Progress User Stories
 1. US 01.01.04 As an entrant, I want to filter events based on my interests and availability. (Ki)
@@ -77,10 +78,7 @@
 
 9. US 02.02.03 As an organizer I want to enable or disable the geolocation requirement for my event. (Semi-Done: Needs confirmation)
 
-10. US 02.04.01 As an organizer I want to upload an event poster to the event details page to provide visual information to entrants. (Re - done, untested)
-
 11. US 02.04.02 As an organizer I want to update an event poster to provide visual information to entrants. (Ky, Re)
-
 
 15. US 02.06.04 As an organizer I want to cancel entrants that did not sign up for the event (Ky, Se)
 
