@@ -67,6 +67,8 @@
 
 10. US 02.04.01 As an organizer I want to upload an event poster to the event details page to provide visual information to entrants. (Re)
 
+11. US 02.04.02 As an organizer I want to update an event poster to provide visual information to entrants. (Re)
+
 ## In Progress User Stories
 1. US 01.01.04 As an entrant, I want to filter events based on my interests and availability. (Ki)
 
@@ -77,8 +79,6 @@
 8. US 02.02.02 As an organizer I want to see on a map where entrants joined my event waiting list from. (Ky) (Se, Aa)
 
 9. US 02.02.03 As an organizer I want to enable or disable the geolocation requirement for my event. (Semi-Done: Needs confirmation)
-
-11. US 02.04.02 As an organizer I want to update an event poster to provide visual information to entrants. (Ky, Re)
 
 15. US 02.06.04 As an organizer I want to cancel entrants that did not sign up for the event (Ky, Se)
 
