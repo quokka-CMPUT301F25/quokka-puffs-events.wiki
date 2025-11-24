@@ -6,7 +6,7 @@ Welcome to the quokka-puffs-events CRC Cards wiki page!
 |------------|
 | Responsibilities |
 | * Works as the entry point for the entire app to access and change the data classes <br/> * A singleton class that all data actions must be ran through <br/> * This class will allow the rest of the App to be database agnostic |
-| Collaborators |
+| Collaborators |EditEventFragment
 | * All Fragments and Activities |
 
 | Event |
@@ -113,6 +113,13 @@ Welcome to the quokka-puffs-events CRC Cards wiki page!
 |------------|
 | Responsibilities |
 | * Allow User to create events <br /> * Allow User to add photos, description, date, and required participant information |
+| Collaborators |
+| * Event <br /> * Database <br /> * Notif <br/> * DashboardActivity <br/> * User|
+
+| EditEventFragment |
+|------------|
+| Responsibilities |
+| * Allow Organizers to edit events <br /> * Allow User to edit photos, description, date, and required participant information |
 | Collaborators |
 | * Event <br /> * Database <br /> * Notif <br/> * DashboardActivity <br/> * User|
 
