@@ -39,12 +39,19 @@ Welcome to the quokka-puffs-events CRC Cards wiki page!
 | Collaborators |
 | * AdminPhotoFragment <br/> * AdminEventFragment <br/> * AdminUserFragment <br/> * AdminNotificationFragment <br/> * SettingFragment <br/> * Database|
 
+| AdminEventDetailsFrag |
+|------------|
+| Responsibilities |
+| * Display the details of the selected event |
+| Collaborators |
+| * AdminEventFragAdapter <br/> * AdminEventFragment <br/> *   User <br/> * Event <br/> * Database |
+
 | AdminEventFragment |
 |------------|
 | Responsibilities |
 | * Display All Events in Database |
 | Collaborators |
-| * User <br/> * Database <br/> * AdminActivity <br /> * AdminEventFragAdapter|
+| * User <br/> * Database <br/> * AdminActivity <br /> * AdminEventFragAdapter |
 
 | AdminNotificationFragment |
 |------------|
@@ -52,6 +59,13 @@ Welcome to the quokka-puffs-events CRC Cards wiki page!
 | * Display All Notifications in Database |
 | Collaborators |
 | * User <br/> * Database <br/> * AdminActivity <br /> * AdminNotifFragAdapter|
+
+| AdminNotifDetailsFrag |
+|------------|
+| Responsibilities |
+| * Display the details of the selected event |
+| Collaborators |
+| * AdminNotifFragAdapter <br/> * AdminNotifFragment <br/> *   User <br/> * Event <br/> * Notif <br/> * Database |
 
 | AdminPhotoFragment |
 |------------|
@@ -66,6 +80,13 @@ Welcome to the quokka-puffs-events CRC Cards wiki page!
 | * Update User Database <br /> * Removes Users <br /> * View User’s Information |
 | Collaborators |
 | * Database <br /> * User <br /> * Notif <br /> * AdminUserFragAdapter|
+
+| AdminUserDetailsFrag |
+|------------|
+| Responsibilities |
+| * Display the details of the selected event |
+| Collaborators |
+| * AdminUserFragAdapter <br/> * AdminUserFragment <br/> * User <br/> * Event <br/> * Database |
 
 | ChangeProfileSettings |
 |------------|
