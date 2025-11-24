@@ -1,7 +1,7 @@
 ## Complete User Stories
 1. US 01.01.01 As an entrant, I want to join the waiting list for a specific event (Tested)
 
-2. US 01.01.02 As an entrant, I want to leave the waiting list for a specific event - kish
+2. US 01.01.02 As an entrant, I want to leave the waiting list for a specific event (Untested)
 
 3. US 01.01.03 As an entrant, I want to be able to see a list of events that I can join the waiting list for. (Tested)
 
@@ -35,11 +35,11 @@
 
 16. US 02.03.01 As an organizer I want to OPTIONALLY limit the number of entrants who can join my waiting list. (Tested)
 
-17. US 02.05.01 As an organizer I want to send a notification to chosen entrants to sign up for events.
+17. US 02.05.01 As an organizer I want to send a notification to chosen entrants to sign up for events. (Untested)
 
 18. US 02.05.02 As an organizer I want to set the system to sample a specified number of attendees to register for the event. (Tested)
 
-19. US 02.05.03 As an organizer I want to be able to draw a replacement applicant from the pooling system when a previously selected applicant cancels or rejects the invitation.
+19. US 02.05.03 As an organizer I want to be able to draw a replacement applicant from the pooling system when a previously selected applicant cancels or rejects the invitation. (Untested)
 
 20. US 02.07.02 As an organizer I want to send notifications to all selected entrants (Testing)
 
