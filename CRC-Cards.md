@@ -244,6 +244,15 @@ Welcome to the quokka-puffs-events CRC Cards wiki page!
 | Collaborators |
 | * SettingFrag |
 
+| OrgViewParticipantsFragAdapter |
+|------------|
+| Responsibilities |
+| * Update Display <br /> * Provide fragment to OrganizerViewParticipantsFragment |
+| Collaborators |
+| * OrganizerViewParticipantsFragment <br /> * Database |
+
+
+
 | LoadingActivity |
 |------------|
 | Responsibilities |
