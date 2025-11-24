@@ -172,6 +172,27 @@ Welcome to the quokka-puffs-events CRC Cards wiki page!
 | Collaborators |
 | * Database <br /> * User <br /> * EventListFragAdapter|
 
+| OrganizerViewParticipantsFragment |
+|------------|
+| Responsibilities |
+| * Allow organizer's to view participants in event <br /> * Allow organizer to redraw canceled entrants <br /> * Allow organizer to create a csv of accepted entrants <br /> * Allow organizer to redraw canceled entrants <br /> * Allow organizers to go to send notifications fragment <br /> * Allow organizer to redraw canceled entrants <br /> * Allow organizer to go to OrganizerViewParticipantsInformationFragment |
+| Collaborators |
+| * Database <br /> * User <br /> * OrgViewParticipantsFragAdapter <br /> * Event |
+
+| OrganizerEventDetails |
+|------------|
+| Responsibilities |
+| * Allow organizer's to navigate to EditEventFragment, QRCode, viewing participants <br /> * Allow organizers to run the lottery|
+| Collaborators |
+| * Database <br /> * User <br /> * OrganizerViewParticipantsFragment <br /> * Event <br /> * EditEventFragment |
+
+| OrganizerViewParticipantsInformationFragment |
+|------------|
+| Responsibilities |
+| * Allow organizers view an entrant's information <br /> * Allow organizers to cancel an entrant <br /> * Allow organizers to navigate back to OrganizerViewParticipantsFragment |
+| Collaborators |
+| * Database <br /> * User  <br /> * Event |
+
 # View
 
 | AdminEventFragAdapter |
