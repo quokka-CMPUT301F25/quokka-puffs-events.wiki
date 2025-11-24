@@ -17,7 +17,7 @@
 
 9. US 01.04.02 As an entrant I want to receive notification of when I am not chosen on the app (when I "lose" the lottery) (Tested)
 
-> (Untested) 10. US 01.04.03 As an entrant I want to opt out of receiving notifications from organizers and admins
+> 10. US 01.04.03 As an entrant I want to opt out of receiving notifications from organizers and admins (Tested)
 
 > (Untested) 11. US 01.05.01 As an entrant I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up.
 
