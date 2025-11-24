@@ -63,7 +63,7 @@ Welcome to the quokka-puffs-events CRC Cards wiki page!
 | AdminNotifDetailsFrag |
 |------------|
 | Responsibilities |
-| * Display the details of the selected event |
+| * Display the details of the selected notification |
 | Collaborators |
 | * AdminNotifFragAdapter <br/> * AdminNotifFragment <br/> *   User <br/> * Event <br/> * Notif <br/> * Database |
 
@@ -84,7 +84,7 @@ Welcome to the quokka-puffs-events CRC Cards wiki page!
 | AdminUserDetailsFrag |
 |------------|
 | Responsibilities |
-| * Display the details of the selected event |
+| * Display the details of the selected user|
 | Collaborators |
 | * AdminUserFragAdapter <br/> * AdminUserFragment <br/> * User <br/> * Event <br/> * Database |
 
