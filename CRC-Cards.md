@@ -116,6 +116,13 @@ Welcome to the quokka-puffs-events CRC Cards wiki page!
 | Collaborators |
 | * Event <br /> * Database <br /> * Notif <br/> * DashboardActivity <br/> * User|
 
+| EntrantEventDetailsFragment |
+|------------|
+| Responsibilities |
+| * Allow Entrants to view events |
+| Collaborators |
+| * Event <br /> * Database <br /> * Notif <br/> * DashboardActivity <br/> * User|
+
 | EditEventFragment |
 |------------|
 | Responsibilities |
@@ -144,12 +151,26 @@ Welcome to the quokka-puffs-events CRC Cards wiki page!
 | Collaborators |
 | * Database <br /> * User <br /> * NotificationArrayAdapter|
 
-| OrganizeEventDetails |
+| OrganizerViewParticipantsFragment |
 |------------|
 | Responsibilities |
-| * Allow User to run lottery system on an event |
+| * Allow organizer's to view participants in event <br /> * Allow organizer to redraw canceled entrants <br /> * Allow organizer to create a csv of accepted entrants <br /> * Allow organizer to redraw canceled entrants <br /> * Allow organizers to go to send notifications fragment <br /> * Allow organizer to redraw canceled entrants <br /> * Allow organizer to go to OrganizerViewParticipantsInformationFragment |
 | Collaborators |
-| * Database <br /> * Event|
+| * Database <br /> * User <br /> * OrgViewParticipantsFragAdapter <br /> * Event |
+
+| OrganizerEventDetails |
+|------------|
+| Responsibilities |
+| * Allow organizer's to navigate to EditEventFragment, QRCode, viewing participants <br /> * Allow organizers to run the lottery|
+| Collaborators |
+| * Database <br /> * User <br /> * OrganizerViewParticipantsFragment <br /> * Event <br /> * EditEventFragment |
+
+| OrganizerViewParticipantsInformationFragment |
+|------------|
+| Responsibilities |
+| * Allow organizers view an entrant's information <br /> * Allow organizers to cancel an entrant <br /> * Allow organizers to navigate back to OrganizerViewParticipantsFragment |
+| Collaborators |
+| * Database <br /> * User  <br /> * Event |
 
 | QRCodeFragment |
 |------------|
@@ -178,27 +199,6 @@ Welcome to the quokka-puffs-events CRC Cards wiki page!
 | * Allow User to see/update personal information, username, password, and email <br /> * Allow User to delete their account from the database |
 | Collaborators |
 | * Database <br /> * User <br /> * EventListFragAdapter|
-
-| OrganizerViewParticipantsFragment |
-|------------|
-| Responsibilities |
-| * Allow organizer's to view participants in event <br /> * Allow organizer to redraw canceled entrants <br /> * Allow organizer to create a csv of accepted entrants <br /> * Allow organizer to redraw canceled entrants <br /> * Allow organizers to go to send notifications fragment <br /> * Allow organizer to redraw canceled entrants <br /> * Allow organizer to go to OrganizerViewParticipantsInformationFragment |
-| Collaborators |
-| * Database <br /> * User <br /> * OrgViewParticipantsFragAdapter <br /> * Event |
-
-| OrganizerEventDetails |
-|------------|
-| Responsibilities |
-| * Allow organizer's to navigate to EditEventFragment, QRCode, viewing participants <br /> * Allow organizers to run the lottery|
-| Collaborators |
-| * Database <br /> * User <br /> * OrganizerViewParticipantsFragment <br /> * Event <br /> * EditEventFragment |
-
-| OrganizerViewParticipantsInformationFragment |
-|------------|
-| Responsibilities |
-| * Allow organizers view an entrant's information <br /> * Allow organizers to cancel an entrant <br /> * Allow organizers to navigate back to OrganizerViewParticipantsFragment |
-| Collaborators |
-| * Database <br /> * User  <br /> * Event |
 
 # View
 
@@ -244,21 +244,12 @@ Welcome to the quokka-puffs-events CRC Cards wiki page!
 | Collaborators |
 | * AdminNotificationFragment <br /> * NotificationFragment|
 
-| SettingFragAdapter |
-|------------|
-| Responsibilities |
-| * Update Display <br /> * Provide fragment to SettingFrag |
-| Collaborators |
-| * SettingFrag |
-
 | OrgViewParticipantsFragAdapter |
 |------------|
 | Responsibilities |
 | * Update Display <br /> * Provide fragment to OrganizerViewParticipantsFragment |
 | Collaborators |
 | * OrganizerViewParticipantsFragment <br /> * Database |
-
-
 
 | LoadingActivity |
 |------------|
