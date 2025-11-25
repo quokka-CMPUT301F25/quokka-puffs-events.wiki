@@ -3,27 +3,27 @@
 
 2. US 01.01.02 As an entrant, I want to leave the waiting list for a specific event (Untested)
 
-3. US 01.01.03 As an entrant, I want to be able to see a list of events that I can join the waiting list for. (Tested)
+3. US 01.01.03 As an entrant, I want to be able to see a list of events that I can join the waiting list for. (Tested) - ERRORS
 
 4. US 01.02.01 As an entrant, I want to provide my personal information such as name, email and optional phone number in the app (Tested)
 
 5. US 01.02.02 As an entrant I want to update information such as name, email and contact information on my profile (Tested)
 
-6. US 01.02.03 As an entrant, I want to have a history of events I have registered for, whether I was selected or not. -Aaron
+6. US 01.02.03 As an entrant, I want to have a history of events I have registered for, whether I was selected or not. (Untested)
 
 7. US 01.02.04 As an entrant, I want to delete my profile if I no longer wish to use the app. (Tested)
 
 8. US 01.04.01 As an entrant I want to receive notification when I am chosen to participate from the waiting list (when I "win" the lottery) (Tested)
 
-9. US 01.04.02 As an entrant I want to receive notification of when I am not chosen on the app (when I "lose" the lottery) (Tested)
+9. US 01.04.02 As an entrant I want to receive notification of when I am not chosen on the app (when I "lose" the lottery) (Tested) - ERRORS
 
 10. US 01.04.03 As an entrant I want to opt out of receiving notifications from organizers and admins (Tested)
 
 > (Untested) 11. US 01.05.01 As an entrant I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up.
 
-12. US 01.05.02 As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event. (Tested)
+12. US 01.05.02 As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event. (Tested) - ERRORS
 
-13. US 01.05.03 As an entrant I want to be able to decline an invitation when chosen to participate in an event. (Tested)
+13. US 01.05.03 As an entrant I want to be able to decline an invitation when chosen to participate in an event. (Tested) - ERRORS
 
 14. US 01.07.01 As an entrant, I want to be identified by my device, so that I don't have to use a username and password. (Tested)
 
@@ -41,7 +41,7 @@
 
 19. US 02.05.03 As an organizer I want to be able to draw a replacement applicant from the pooling system when a previously selected applicant cancels or rejects the invitation. (Untested)
 
-20. US 02.07.02 As an organizer I want to send notifications to all selected entrants (Testing)
+20. US 02.07.02 As an organizer I want to send notifications to all selected entrants (Untested)
 
 21. US 03.01.01 As an administrator, I want to be able to remove events. (Tested)
 
