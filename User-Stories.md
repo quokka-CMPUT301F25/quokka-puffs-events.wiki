@@ -75,6 +75,14 @@
 
 5. US 01.06.02 As an entrant I want to be able to be sign up for an event by from the event details. (Semi-Done)(Aa, Se) (Untested)
 
+15. US 02.06.04 As an organizer I want to cancel entrants that did not sign up for the event (Ky, Se) (Untested)
+
+18. US 02.07.03 As an organizer I want to send a notification to all cancelled entrants (Aa) (Untested)
+
+19. US 03.03.01 As an administrator, I want to be able to remove images. (Ki) (Untested)
+
+20. US 03.06.01 As an administrator, I want to be able to browse images that are uploaded so I can remove them if necessary. (Ki) (Untested)
+
 ## In Progress User Stories
 1. US 01.01.04 As an entrant, I want to filter events based on my interests and availability. (Ki)
 
@@ -83,11 +91,3 @@
 8. US 02.02.02 As an organizer I want to see on a map where entrants joined my event waiting list from. (Ky) (Se, Aa)
 
 9. US 02.02.03 As an organizer I want to enable or disable the geolocation requirement for my event. (Semi-Done: Needs confirmation)
-
-15. US 02.06.04 As an organizer I want to cancel entrants that did not sign up for the event (Ky, Se)
-
-18. US 02.07.03 As an organizer I want to send a notification to all cancelled entrants (Aa)
-
-19. US 03.03.01 As an administrator, I want to be able to remove images. (Ki)
-
-20. US 03.06.01 As an administrator, I want to be able to browse images that are uploaded so I can remove them if necessary. (Ki)
