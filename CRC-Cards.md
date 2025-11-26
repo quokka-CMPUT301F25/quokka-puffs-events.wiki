@@ -130,6 +130,13 @@ Welcome to the quokka-puffs-events CRC Cards wiki page!
 | Collaborators |
 | * Event <br /> * Database <br /> * Notif <br/> * DashboardActivity <br/> * User|
 
+| FCMManager |
+|------------|
+| Responsibilities |
+| *  |
+| Collaborators |
+| * |
+
 | HomeFragment |
 |------------|
 | Responsibilities |
@@ -150,6 +157,13 @@ Welcome to the quokka-puffs-events CRC Cards wiki page!
 | * Allow User to see all notifications from events |
 | Collaborators |
 | * Database <br /> * User <br /> * NotificationArrayAdapter|
+
+| NotificationDetailsFragment |
+|------------|
+| Responsibilities |
+| * |
+| Collaborators |
+| * |
 
 | OrganizerViewParticipantsFragment |
 |------------|
@@ -192,6 +206,13 @@ Welcome to the quokka-puffs-events CRC Cards wiki page!
 | * Allow User to filter and register for events |
 | Collaborators |
 | * Database <br /> * User <br /> * Event <br /> * EventListFragAdapter|
+
+| SendMessage |
+|------------|
+| Responsibilities |
+| * |
+| Collaborators |
+| * |
 
 | SettingFragment |
 |------------|
@@ -257,3 +278,10 @@ Welcome to the quokka-puffs-events CRC Cards wiki page!
 | * Shows loading screen when user waits to enter app |
 | Collaborators |
 | * LoginActivity |
+
+| MapsActivity |
+|------------|
+| Responsibilities |
+| * |
+| Collaborators |
+| * |
