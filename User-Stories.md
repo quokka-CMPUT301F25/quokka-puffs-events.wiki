@@ -55,19 +55,23 @@
 
 26. US 03.08.01 As an administrator, I want to review logs of all notifications sent to entrants by organizers. (Tested)
 
-12. US 02.06.01 As an organizer I want to view a list of all chosen entrants who are invited to apply. (Ky, Re)
+12. US 02.06.01 As an organizer I want to view a list of all chosen entrants who are invited to apply. (Ky, Re) (Untested?)
 
-13. US 02.06.02 As an organizer I want to see a list of all the cancelled entrants. (Ky, Re)
+13. US 02.06.02 As an organizer I want to see a list of all the cancelled entrants. (Ky, Re) (Untested?)
 
-14. US 02.06.03 As an organizer I want to see a final list of entrants who enrolled for the event. (Ky, Re)
+14. US 02.06.03 As an organizer I want to see a final list of entrants who enrolled for the event. (Ky, Re) (Untested?)
 
-2. US 01.05.04 As an entrant, I want to know how many total entrants are on the waiting list for an event. (Ky)
+2. US 01.05.04 As an entrant, I want to know how many total entrants are on the waiting list for an event. (Ky) (Untested?)
 
-7. US 02.02.01 As an organizer I want to view the list of entrants who joined my event waiting list (Ky, Re)
+7. US 02.02.01 As an organizer I want to view the list of entrants who joined my event waiting list (Ky, Re) (Untested?)
 
-10. US 02.04.01 As an organizer I want to upload an event poster to the event details page to provide visual information to entrants. (Re)
+10. US 02.04.01 As an organizer I want to upload an event poster to the event details page to provide visual information to entrants. (Re) (Untested?)
 
-11. US 02.04.02 As an organizer I want to update an event poster to provide visual information to entrants. (Re)
+11. US 02.04.02 As an organizer I want to update an event poster to provide visual information to entrants. (Re) (Untested?)
+
+17. US 02.07.01 As an organizer I want to send notifications to all entrants on the waiting list (Aa) (Untested)
+
+16. US 02.06.05 As an organizer I want to export a final list of entrants who enrolled for the event in CSV format. (Se, Aa, Ki) (Untested?)
 
 ## In Progress User Stories
 1. US 01.01.04 As an entrant, I want to filter events based on my interests and availability. (Ki)
@@ -81,10 +85,6 @@
 9. US 02.02.03 As an organizer I want to enable or disable the geolocation requirement for my event. (Semi-Done: Needs confirmation)
 
 15. US 02.06.04 As an organizer I want to cancel entrants that did not sign up for the event (Ky, Se)
-
-16. US 02.06.05 As an organizer I want to export a final list of entrants who enrolled for the event in CSV format. (Se, Aa, Ki)
-
-17. US 02.07.01 As an organizer I want to send notifications to all entrants on the waiting list (Aa)
 
 18. US 02.07.03 As an organizer I want to send a notification to all cancelled entrants (Aa)
 
