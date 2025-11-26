@@ -73,12 +73,12 @@
 
 16. US 02.06.05 As an organizer I want to export a final list of entrants who enrolled for the event in CSV format. (Se, Aa, Ki) (Untested?)
 
+5. US 01.06.02 As an entrant I want to be able to be sign up for an event by from the event details. (Semi-Done)(Aa, Se) (Untested)
+
 ## In Progress User Stories
 1. US 01.01.04 As an entrant, I want to filter events based on my interests and availability. (Ki)
 
 3. US 01.05.05 As an entrant, I want to be informed about the criteria or guidelines for the lottery selection process. (Semi-Done)
-
-5. US 01.06.02 As an entrant I want to be able to be sign up for an event by from the event details. (Semi-Done)(Aa, Se)
 
 8. US 02.02.02 As an organizer I want to see on a map where entrants joined my event waiting list from. (Ky) (Se, Aa)
 
