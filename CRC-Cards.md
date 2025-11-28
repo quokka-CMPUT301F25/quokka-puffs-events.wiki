@@ -6,7 +6,7 @@ Welcome to the quokka-puffs-events CRC Cards wiki page!
 |------------|
 | Responsibilities |
 | * Works as the entry point for the entire app to access and change the data classes <br/> * A singleton class that all data actions must be ran through <br/> * This class will allow the rest of the App to be database agnostic |
-| Collaborators |EditEventFragment
+| Collaborators |
 | * All Fragments and Activities |
 
 | Event |
@@ -74,6 +74,13 @@ Welcome to the quokka-puffs-events CRC Cards wiki page!
 | Collaborators |
 | * User <br/> * Database <br/> * AdminActivity <br /> * AdminPhotoFragAdapter|
 
+| AdminPhotoDetailsFragment |
+|------------|
+| Responsibilities |
+| * Display a single Photo to user from image fragment |
+| Collaborators |
+| * User <br/> * Database <br/> * AdminActivity <br /> * AdminPhotoFragAdapter|
+
 | AdminUserFragment |
 |------------|
 | Responsibilities |
@@ -133,9 +140,24 @@ Welcome to the quokka-puffs-events CRC Cards wiki page!
 | FCMManager |
 |------------|
 | Responsibilities |
-| *  |
+| *  Identifies which device to send a push notification to|
+| Collaborators |
+| * Database <br /> * User|
+
+| FilterSettingsFrag ????|
+|------------|
+| Responsibilities |
+| *  Displays what filters are available for entrants to go through events|
 | Collaborators |
 | * |
+
+| FindEventsFrag |
+|------------|
+| Responsibilities |
+| *  Displays what filters are available for entrants to go through events|
+| Collaborators |
+| * Database <br /> * AdminEventFragAdapter|
+
 
 | HomeFragment |
 |------------|
@@ -161,9 +183,9 @@ Welcome to the quokka-puffs-events CRC Cards wiki page!
 | NotificationDetailsFragment |
 |------------|
 | Responsibilities |
-| * |
+| * DIsplays notification information to entrant|
 | Collaborators |
-| * |
+| * Database <br /> * Notif <br /> * User <br /> * Event|
 
 | OrganizerViewParticipantsFragment |
 |------------|
@@ -186,13 +208,6 @@ Welcome to the quokka-puffs-events CRC Cards wiki page!
 | Collaborators |
 | * Database <br /> * User  <br /> * Event |
 
-| QRCodeFragment |
-|------------|
-| Responsibilities |
-| * Opens camera to allow users to access events via QR Code <br/> |
-| Collaborators |
-| * Event <br/> * Database <br/> * DashboardActivity|
-
 | RegisterActivity |
 |------------|
 | Responsibilities |
@@ -207,12 +222,12 @@ Welcome to the quokka-puffs-events CRC Cards wiki page!
 | Collaborators |
 | * Database <br /> * User <br /> * Event <br /> * EventListFragAdapter|
 
-| SendMessage |
+| SendMessageFragment |
 |------------|
 | Responsibilities |
-| * |
+| * Allows user to create a notification to send to participants|
 | Collaborators |
-| * |
+| * Database <br /> * Event <br /> * OrganizerEventDetails <br /> * DashboardActivity|
 
 | SettingFragment |
 |------------|
@@ -278,10 +293,3 @@ Welcome to the quokka-puffs-events CRC Cards wiki page!
 | * Shows loading screen when user waits to enter app |
 | Collaborators |
 | * LoginActivity |
-
-| MapsActivity |
-|------------|
-| Responsibilities |
-| * |
-| Collaborators |
-| * |
