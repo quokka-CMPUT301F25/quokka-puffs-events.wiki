@@ -55,33 +55,33 @@
 
 28. US 03.08.01 As an administrator, I want to review logs of all notifications sent to entrants by organizers. (Tested)
 
-> 29. US 02.06.01 As an organizer I want to view a list of all chosen entrants who are invited to apply. (Ky, Re) (Untested?)
+> 29. US 02.06.01 As an organizer I want to view a list of all chosen entrants who are invited to apply. Untested?)
 
-> 30. US 02.06.02 As an organizer I want to see a list of all the cancelled entrants. (Ky, Re) (Untested?)
+> 30. US 02.06.02 As an organizer I want to see a list of all the cancelled entrants. (Untested?)
 
-> 31. US 02.06.03 As an organizer I want to see a final list of entrants who enrolled for the event. (Ky, Re) (Untested?)
+> 31. US 02.06.03 As an organizer I want to see a final list of entrants who enrolled for the event. (Untested?)
 
-> 32. US 01.05.04 As an entrant, I want to know how many total entrants are on the waiting list for an event. (Ky) (Untested?)
+> 32. US 01.05.04 As an entrant, I want to know how many total entrants are on the waiting list for an event. (Untested?)
 
-> 33. US 02.02.01 As an organizer I want to view the list of entrants who joined my event waiting list (Ky, Re) (Untested?)
+> 33. US 02.02.01 As an organizer I want to view the list of entrants who joined my event waiting list (Untested?)
 
-> 34. US 02.04.01 As an organizer I want to upload an event poster to the event details page to provide visual information to entrants. (Re) (Untested?)
+> 34. US 02.04.01 As an organizer I want to upload an event poster to the event details page to provide visual information to entrants. (Untested?)
 
-> 35. US 02.04.02 As an organizer I want to update an event poster to provide visual information to entrants. (Re) (Untested?)
+> 35. US 02.04.02 As an organizer I want to update an event poster to provide visual information to entrants. (Untested?)
 
-> 36. US 02.07.01 As an organizer I want to send notifications to all entrants on the waiting list (Aa) (Untested)
+> 36. US 02.07.01 As an organizer I want to send notifications to all entrants on the waiting list (Untested)
 
-> 37. US 02.06.05 As an organizer I want to export a final list of entrants who enrolled for the event in CSV format. (Se, Aa, Ki) (Untested?)
+> 37. US 02.06.05 As an organizer I want to export a final list of entrants who enrolled for the event in CSV format. (Untested?)
 
-> 38. US 01.06.02 As an entrant I want to be able to be sign up for an event by from the event details. (Aa, Se) (Untested)
+> 38. US 01.06.02 As an entrant I want to be able to be sign up for an event by from the event details. (Untested)
 
-> 39. US 02.06.04 As an organizer I want to cancel entrants that did not sign up for the event (Ky, Se) (Untested)
+> 39. US 02.06.04 As an organizer I want to cancel entrants that did not sign up for the event (Untested)
 
-> 40. US 02.07.03 As an organizer I want to send a notification to all cancelled entrants (Aa) (Untested)
+> 40. US 02.07.03 As an organizer I want to send a notification to all cancelled entrants (Untested)
 
-> 41. US 03.03.01 As an administrator, I want to be able to remove images. (Ki) (Untested)
+> 41. US 03.03.01 As an administrator, I want to be able to remove images. (Untested)
 
-> 42. US 03.06.01 As an administrator, I want to be able to browse images that are uploaded so I can remove them if necessary. (Ki) (Untested)
+> 42. US 03.06.01 As an administrator, I want to be able to browse images that are uploaded so I can remove them if necessary. (Untested)
 
 ## In Progress User Stories
 1. US 01.01.04 As an entrant, I want to filter events based on my interests and availability. (Ki)
