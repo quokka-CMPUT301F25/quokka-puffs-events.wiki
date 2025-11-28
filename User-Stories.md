@@ -83,10 +83,10 @@
 
 > 42. US 03.06.01 As an administrator, I want to be able to browse images that are uploaded so I can remove them if necessary. (Untested)
 
-## In Progress User Stories
-1. US 01.01.04 As an entrant, I want to filter events based on my interests and availability. (Ki)
+> 43. US 01.01.04 As an entrant, I want to filter events based on my interests and availability. (Untested)
 
-3. US 01.05.05 As an entrant, I want to be informed about the criteria or guidelines for the lottery selection process. (Semi-Done)
+## In Progress User Stories
+3. US 01.05.05 As an entrant, I want to be informed about the criteria or guidelines for the lottery selection process. (Sp) (Semi-Done)
 
 8. US 02.02.02 As an organizer I want to see on a map where entrants joined my event waiting list from. (Ky) (Se, Aa)
 
