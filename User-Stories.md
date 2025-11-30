@@ -67,17 +67,17 @@
 
 34. US 02.04.01 As an organizer I want to upload an event poster to the event details page to provide visual information to entrants. (Tested)
 
-> 35. US 02.04.02 As an organizer I want to update an event poster to provide visual information to entrants. (Untested?) (REANNA - IN PROGRESS)
+35. US 02.04.02 As an organizer I want to update an event poster to provide visual information to entrants. (Tested)
 
 > 36. US 02.07.01 As an organizer I want to send notifications to all entrants on the waiting list (Untested) (REANNA - IN PROGRESS)
 
 > 37. US 02.06.05 As an organizer I want to export a final list of entrants who enrolled for the event in CSV format. (Untested?)
 
-> 38. US 01.06.02 As an entrant I want to be able to be sign up for an event by from the event details. (Untested) (REANNA - IN PROGRESS)
+> 38. US 01.06.02 As an entrant I want to be able to be sign up for an event by from the event details. (Untested)
 
-> 39. US 02.06.04 As an organizer I want to cancel entrants that did not sign up for the event (Untested) 
+> 39. US 02.06.04 As an organizer I want to cancel entrants that did not sign up for the event (Untested) (REANNA - IN PROGRESS)
 
-> 40. US 02.07.03 As an organizer I want to send a notification to all cancelled entrants (Untested)
+> 40. US 02.07.03 As an organizer I want to send a notification to all cancelled entrants (Untested) (REANNA - IN PROGRESS)
 
 41. US 03.03.01 As an administrator, I want to be able to remove images. (Untested) - Kishan 
 
