@@ -1,15 +1,15 @@
 ## Complete User Stories
-1. **US 01.01.01 As an entrant, I want to join the waiting list for a specific event (Tested) - ERRORS**
+1. **US 01.01.01 As an entrant, I want to join the waiting list for a specific event (Tested) - ERRORS**  (I didnt get any errors for this one, Seth)
 
-> 2. US 01.01.02 As an entrant, I want to leave the waiting list for a specific event (Testing) (Seth)
+> 2. US 01.01.02 As an entrant, I want to leave the waiting list for a specific event (Tested)
 
-3. **US 01.01.03 As an entrant, I want to be able to see a list of events that I can join the waiting list for. (Tested) - ERRORS**
+3. **US 01.01.03 As an entrant, I want to be able to see a list of events that I can join the waiting list for. (Tested) - ERRORS**  (I didnt get any errors for this one, Seth)
 
 4. US 01.02.01 As an entrant, I want to provide my personal information such as name, email and optional phone number in the app (Tested)
 
 5. US 01.02.02 As an entrant I want to update information such as name, email and contact information on my profile (Tested)
 
-> 6. US 01.02.03 As an entrant, I want to have a history of events I have registered for, whether I was selected or not. (Untested)
+> 6. US 01.02.03 As an entrant, I want to have a history of events I have registered for, whether I was selected or not. (Testing) (Seth)
 
 7. US 01.02.04 As an entrant, I want to delete my profile if I no longer wish to use the app. (Tested)
 
