@@ -65,7 +65,7 @@
 
 > 33. US 02.02.01 As an organizer I want to view the list of entrants who joined my event waiting list (Untested?) (KYLE - IN PROGRESS) 
 
-> 34. US 02.04.01 As an organizer I want to upload an event poster to the event details page to provide visual information to entrants. (Untested?) (REANNA - IN PROGRESS)
+34. US 02.04.01 As an organizer I want to upload an event poster to the event details page to provide visual information to entrants. (Tested)
 
 > 35. US 02.04.02 As an organizer I want to update an event poster to provide visual information to entrants. (Untested?) (REANNA - IN PROGRESS)
 
