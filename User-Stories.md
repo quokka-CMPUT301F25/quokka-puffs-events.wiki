@@ -25,7 +25,7 @@
 
 13. **US 01.05.03 As an entrant I want to be able to decline an invitation when chosen to participate in an event. (Tested) - ERRORS**
 
-14. US 01.07.01 As an entrant, I want to be identified by my device, so that I don't have to use a username and password. (Tested)
+14. **US 01.07.01 As an entrant, I want to be identified by my device, so that I don't have to use a username and password. (Tested) - ERRORS**
 
 > 15. US 01.06.01 As an entrant I want to view event details within the app by scanning the promotional QR code. (Untested)
 
