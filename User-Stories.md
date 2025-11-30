@@ -69,7 +69,7 @@
 
 35. US 02.04.02 As an organizer I want to update an event poster to provide visual information to entrants. (Tested)
 
-> 36. US 02.07.01 As an organizer I want to send notifications to all entrants on the waiting list (Untested) (REANNA - IN PROGRESS)
+36. US 02.07.01 As an organizer I want to send notifications to all entrants on the waiting list (Tested)
 
 > 37. US 02.06.05 As an organizer I want to export a final list of entrants who enrolled for the event in CSV format. (Untested?)
 
