@@ -9,7 +9,7 @@
 
 5. US 01.02.02 As an entrant I want to update information such as name, email and contact information on my profile (Tested)
 
-> 6. US 01.02.03 As an entrant, I want to have a history of events I have registered for, whether I was selected or not. (Testing) (Seth)
+6. US 01.02.03 As an entrant, I want to have a history of events I have registered for, whether I was selected or not. (Tested)
 
 7. US 01.02.04 As an entrant, I want to delete my profile if I no longer wish to use the app. (Tested)
 
