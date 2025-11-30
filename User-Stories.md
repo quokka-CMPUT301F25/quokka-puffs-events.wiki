@@ -73,7 +73,7 @@
 
 > 37. US 02.06.05 As an organizer I want to export a final list of entrants who enrolled for the event in CSV format. (Untested?)
 
-> 38. US 01.06.02 As an entrant I want to be able to be sign up for an event by from the event details. (Untested)
+> 38. US 01.06.02 As an entrant I want to be able to be sign up for an event by from the event details. (Testing) (Seth)
 
 > 39. US 02.06.04 As an organizer I want to cancel entrants that did not sign up for the event (Untested) (REANNA - IN PROGRESS)
 
