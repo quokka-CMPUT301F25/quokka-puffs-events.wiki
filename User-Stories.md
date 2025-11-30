@@ -3,7 +3,7 @@
 
 2. US 01.01.02 As an entrant, I want to leave the waiting list for a specific event (Tested)
 
-3. **US 01.01.03 As an entrant, I want to be able to see a list of events that I can join the waiting list for. (Tested) - ERRORS**  (I didnt get any errors for this one, Seth)
+> 3. **US 01.01.03 As an entrant, I want to be able to see a list of events that I can join the waiting list for. (Tested) - ERRORS**  (I didnt get any errors for this one, Seth)
 
 4. US 01.02.01 As an entrant, I want to provide my personal information such as name, email and optional phone number in the app (Tested)
 
@@ -15,17 +15,17 @@
 
 8. US 01.04.01 As an entrant I want to receive notification when I am chosen to participate from the waiting list (when I "win" the lottery) (Tested)
 
-9. **US 01.04.02 As an entrant I want to receive notification of when I am not chosen on the app (when I "lose" the lottery) (Tested) - ERRORS**
+> 9. **US 01.04.02 As an entrant I want to receive notification of when I am not chosen on the app (when I "lose" the lottery) (Tested) - ERRORS**
 
 10. US 01.04.03 As an entrant I want to opt out of receiving notifications from organizers and admins (Tested)
 
 > 11. US 01.05.01 As an entrant I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up. (Untested) 
 
-12. **US 01.05.02 As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event. (Tested) - ERRORS**
+> 12. **US 01.05.02 As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event. (Tested) - ERRORS**
 
-13. **US 01.05.03 As an entrant I want to be able to decline an invitation when chosen to participate in an event. (Tested) - ERRORS**
+> 13. **US 01.05.03 As an entrant I want to be able to decline an invitation when chosen to participate in an event. (Tested) - ERRORS**
 
-14. **US 01.07.01 As an entrant, I want to be identified by my device, so that I don't have to use a username and password. (Tested) - ERRORS**
+> 14. **US 01.07.01 As an entrant, I want to be identified by my device, so that I don't have to use a username and password. (Tested) - ERRORS**
 
 > 15. US 01.06.01 As an entrant I want to view event details within the app by scanning the promotional QR code. (Untested)
 
