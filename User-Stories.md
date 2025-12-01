@@ -63,7 +63,7 @@
 
 > 32. US 01.05.04 As an entrant, I want to know how many total entrants are on the waiting list for an event. (Untested?) (Reanna - IN PROGRESS) 
 
-> 33. US 02.02.01 As an organizer I want to view the list of entrants who joined my event waiting list (Untested?) (Reanna - IN PROGRESS) 
+33. US 02.02.01 As an organizer I want to view the list of entrants who joined my event waiting list (Tested)
 
 34. US 02.04.01 As an organizer I want to upload an event poster to the event details page to provide visual information to entrants. (Tested)
 
