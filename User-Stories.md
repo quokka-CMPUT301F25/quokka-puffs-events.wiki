@@ -55,15 +55,15 @@
 
 28. US 03.08.01 As an administrator, I want to review logs of all notifications sent to entrants by organizers. (Tested)
 
-> 29. US 02.06.01 As an organizer I want to view a list of all chosen entrants who are invited to apply. Untested?)(KYLE - IN PROGRESS) 
+> 29. US 02.06.01 As an organizer I want to view a list of all chosen entrants who are invited to apply. Untested?)(Reanna - IN PROGRESS) 
 
-> 30. US 02.06.02 As an organizer I want to see a list of all the cancelled entrants. (Untested?) (KYLE - IN PROGRESS) 
+> 30. US 02.06.02 As an organizer I want to see a list of all the cancelled entrants. (Untested?) (Reanna - IN PROGRESS) 
 
-> 31. US 02.06.03 As an organizer I want to see a final list of entrants who enrolled for the event. (Untested?) (KYLE - IN PROGRESS) 
+> 31. US 02.06.03 As an organizer I want to see a final list of entrants who enrolled for the event. (Untested?) (Reanna - IN PROGRESS) 
 
-> 32. US 01.05.04 As an entrant, I want to know how many total entrants are on the waiting list for an event. (Untested?) (KYLE - IN PROGRESS) 
+> 32. US 01.05.04 As an entrant, I want to know how many total entrants are on the waiting list for an event. (Untested?) (Reanna - IN PROGRESS) 
 
-> 33. US 02.02.01 As an organizer I want to view the list of entrants who joined my event waiting list (Untested?) (KYLE - IN PROGRESS) 
+> 33. US 02.02.01 As an organizer I want to view the list of entrants who joined my event waiting list (Untested?) (Reanna - IN PROGRESS) 
 
 34. US 02.04.01 As an organizer I want to upload an event poster to the event details page to provide visual information to entrants. (Tested)
 
