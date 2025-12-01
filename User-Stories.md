@@ -77,7 +77,7 @@
 
 39. US 02.06.04 As an organizer I want to cancel entrants that did not sign up for the event (Tested)
 
-> 40. US 02.07.03 As an organizer I want to send a notification to all cancelled entrants (Untested) (REANNA - IN PROGRESS)
+> 40. US 02.07.03 As an organizer I want to send a notification to all cancelled entrants (Untested)
 
 41. US 03.03.01 As an administrator, I want to be able to remove images. (Untested) - Kishan 
 
