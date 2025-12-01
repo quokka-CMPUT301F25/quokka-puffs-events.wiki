@@ -4,8 +4,7 @@
 
 ***
 
-
-![UML_QUOKKA](https://github.com/user-attachments/assets/42659175-636a-4b8b-a589-01b73df03e97)
+<img width="5892" height="3339" alt="UML_QUOKKA drawio" src="https://github.com/user-attachments/assets/8d92bac7-a132-4c34-896a-2ae5e02277fd" />
 Note: There is a legend at the bottom of the diagram to see all the connections
 
 ## Link to View UML
