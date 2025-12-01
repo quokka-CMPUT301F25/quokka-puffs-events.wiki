@@ -3,7 +3,7 @@
 
 2. US 01.01.02 As an entrant, I want to leave the waiting list for a specific event (Tested)
 
-3. **US 01.01.03 As an entrant, I want to be able to see a list of events that I can join the waiting list for. (Tested) - ERRORS** - Works for Kishan - (Spencer Testing)
+3. US 01.01.03 As an entrant, I want to be able to see a list of events that I can join the waiting list for. (Tested)
 
 4. US 01.02.01 As an entrant, I want to provide my personal information such as name, email and optional phone number in the app (Tested)
 
@@ -79,7 +79,7 @@
 
 > 40. US 02.07.03 As an organizer I want to send a notification to all cancelled entrants (Untested) - Kishan
 
-41. US 03.03.01 As an administrator, I want to be able to remove images. (Tested) - Seth 
+> 41. US 03.03.01 As an administrator, I want to be able to remove images. (Tested) - Seth 
 
 42. US 03.06.01 As an administrator, I want to be able to browse images that are uploaded so I can remove them if necessary. (Tested)
 
