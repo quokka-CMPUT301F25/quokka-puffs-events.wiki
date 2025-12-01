@@ -6,20 +6,25 @@
 ***
 
 
-![Storyboard Sequence](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/Quokka_Storyboard.png)
+
+![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaFinalImages/Quokka.png)
 Note: Red circles, mouse pointers, and similar will not be incorporated in the final design. Assume these objects to simulate user action / interaction with UI.
 
 ## Loading Screen & Login/Register
 
 ***
 
-![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/Loading.png)
+
+![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaFinalImages/QuokkaLoadingScreen.png)
+
 
 * Accessed from: User opening the app
 * Details:
 > * Displays app logo and name on screen as user loads into the app upon opening
 
-![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/Login.png)
+
+![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaFinalImages/Login.png)
+
 
 (US 01.07.01) => An entrant device should contain account information so that they do not need to sign in again when they open the app. 
 * Accessed from : User opening app (applies to both returning and new users)
@@ -27,7 +32,9 @@ Note: Red circles, mouse pointers, and similar will not be incorporated in the f
 > * Authentication provided by firebase
 > * Provides added security so users can sign in with their email accounts
 
-![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/Register.png)
+
+![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaFinalImages/Register.png)
+
 
 (US 01.02.01) => An entrant should be able to provide their own personal information such as name, email and an optional phone number in the app.
 * Accessed from: User joining app for the first time (Clicking the Register Button)
@@ -42,12 +49,16 @@ Note: Red circles, mouse pointers, and similar will not be incorporated in the f
 
 ***
 
-![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/DashBoard.png)
+
+![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaFinalImages/DashboardFragment.png)
+
 
 
 ### Dashboard Fragment
 
-![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/DashBoardEventFragment.png)
+
+![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaFinalImages/Dashboard.png)
+
 
 (US 01.02.03) => An entrant should have access to a history of events they have registered for, regardless of being selected or not.
 * Accessed from: User signing in / registering into the app 
@@ -59,7 +70,9 @@ Note: Red circles, mouse pointers, and similar will not be incorporated in the f
 
 ### View Event Details
 
-![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/ViewEventDetails.png)
+
+![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaFinalImages/EntrantEventDetails.png)
+
 
 (US 01.05.04) => An entrant should be able to access how many people are on the waiting list
 
@@ -75,17 +88,19 @@ Note: Red circles, mouse pointers, and similar will not be incorporated in the f
 ***
 
 
-![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/Settings.png)
+
+![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaFinalImages/ViewProfileSettings.png)
+
 
 ### Edit Profile & Fragment
 
 ***
 
 
-![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/EditProfile.png)
+
+![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaFinalImages/ChangeProfileSettingsFragment.png)
 
 
-![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/EditProfileFragment.png)
 
 
 (US 01.02.02) => As an entrant I want to update information such as name, email and contact information on my profile.
@@ -105,14 +120,16 @@ Note: Red circles, mouse pointers, and similar will not be incorporated in the f
 ***
 
 
-![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/EventList.png)
 
-![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/EventListRegistered.png)
+![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaFinalImages/EntrantFindEvent.png)
+
+
 
 
 ### Event Dashboard Fragment
 
-![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/EventListFragment.png)
+
+![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaFinalImages/EventListContent.png)
 
 
 (US 01.01.01) => As an entrant, I want to join the waiting list for a specific event
@@ -132,13 +149,14 @@ Note: Red circles, mouse pointers, and similar will not be incorporated in the f
 ***
 
 
-![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/EventListClick.png)
 
-![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/EventListFilter.png)
+![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaFinalImages/filterEvents.png)
 
 
 ### Event Filter Fragment
-![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/EventListFilterFragment.png)
+
+![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaFinalImages/filterEventsFragment.png)
+
 
 
 (US 01.01.04) => As an entrant, I want to filter events based on my interests and availability
@@ -153,7 +171,9 @@ Note: Red circles, mouse pointers, and similar will not be incorporated in the f
 ***
 
 
-![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/Notifications.png)
+
+![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaFinalImages/ViewNotificationsDashboard.png)
+
 
 (US 01.04.01) => As an entrant I want to receive notification when I am chosen to participate from the waiting list (when I "win" the lottery).
 
@@ -177,7 +197,9 @@ Note: Red circles, mouse pointers, and similar will not be incorporated in the f
 ![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/ScanQRCode.png)
 
 
-![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/QRCodeDetails.png)
+
+![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaFinalImages/QrCodeEventDetails.png)
+
 
 (US 01.06.01) => As an entrant I want to view event details within the app by scanning the promotional QR code.
 
@@ -197,11 +219,15 @@ Note: Red circles, mouse pointers, and similar will not be incorporated in the f
 ***
 
 
-![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/MakeAnEvent.png)
+
+![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaFinalImages/OrganizerCreateEvent.png)
+
 
 ### Event Fragment
 
-![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/MakeAnEventFragment.png)
+
+![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaFinalImages/CreatEventFragment.png)
+
 
 (US 02.01.01) => As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app.
 
@@ -218,11 +244,11 @@ Note: Red circles, mouse pointers, and similar will not be incorporated in the f
 > * Organizer can enable or disable the geolocation requirements for the event.
 
 ## Event Settings / Intractable
+### Edit Event Details
 
 ***
 
-
-![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/EventSettings.png)
+![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaFinalImages/OrganizerViewEventDashbaords.png)
 
 (US 02.05.02) => As an organizer I want to set the system to sample a specified number of attendees to register for the event.
 
@@ -230,30 +256,25 @@ Note: Red circles, mouse pointers, and similar will not be incorporated in the f
 * Details:
 > * Organizer can click the Run Lottery button to sample a number of entrants from the waiting list
 
-### Edit Event Details
-***
-
-
-![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/EditEvent.png)
 
 (US 02.04.02) As an organizer I want to update an event poster to provide visual information to entrants. 
 
 * Accessed from: Organizer clicks on Change Details button in OrganizerEventDetails.
 * Details:
-> * Organizer can change the event date
-> * Organizer can change the event description 
 > * Organizer can change/add photos for the event
-> * Organizer can change/add a limit to the participants
-> * Organizer can toggle to show entrant location
 
 ### View Participants / View Final Participants / Send Notifications / Draw / Make CSV
 
 ***
 
 
-![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/ViewParticipantAndDraw.png)
+
+![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaFinalImages/OrganizerViewParticipants.png)
+
 
 ![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/ViewFinalParticipants.png)
+
+![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaFinalImages/OrganizerCreateNotification.png)
 
 
 (US 02.07.01) => As an organizer I want to send notifications to all entrants on the waiting list
@@ -287,7 +308,8 @@ Note: Red circles, mouse pointers, and similar will not be incorporated in the f
 ***
 
 
-![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/ViewParticipiantInformation.png)
+
+![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaFinalImages/OrganizerViewParticipantsInformation.png)
 
 US 02.02.02 As an organizer I want to see on a map where entrants joined my event waiting list from. 
 
@@ -306,7 +328,12 @@ US 02.02.02 As an organizer I want to see on a map where entrants joined my even
 ***
 
 
-![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/AdminPage.png)
+
+![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaFinalImages/AdminViewAllEvents.png)
+
+![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaFinalImages/adminEventDetailsFragment.png)
+
+
 
 (US 03.04.01) => As an administrator, I want to be able to browse events.
 
@@ -323,7 +350,9 @@ US 02.02.02 As an organizer I want to see on a map where entrants joined my even
 ***
 
 
-![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/AdminUserBrowse.png)
+
+![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaFinalImages/AdminUserBrowse.png)
+
 
 (US 03.02.01) => As an administrator, I want to be able to remove profiles.
 
@@ -342,7 +371,11 @@ US 02.02.02 As an organizer I want to see on a map where entrants joined my even
 ***
 
 
-![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/AdminPhotoBrowse.png)
+
+![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaFinalImages/AdminViewAllImages.png)
+
+![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaFinalImages/AdminImageDetailsFragment.png)
+
 
 (US 03.03.01) => As an administrator, I want to be able to remove images.
 
@@ -358,7 +391,11 @@ US 02.02.02 As an organizer I want to see on a map where entrants joined my even
 ***
 
 
-![alt](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/AdminNotificationBrowse.png)
+![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaFinalImages/AdminViewAllNotifs.png)
+
+
+![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaFinalImages/Screenshot%202025-11-30%20at%2010.46.35%E2%80%AFPM.png)
+
 
 (US 03.08.01) => As an administrator, I want to review logs of all notifications sent to entrants by organizers.
 
