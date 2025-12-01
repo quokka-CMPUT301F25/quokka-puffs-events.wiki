@@ -79,7 +79,7 @@
 
 > 40. US 02.07.03 As an organizer I want to send a notification to all cancelled entrants (Untested) - Kishan
 
-> 41. US 03.03.01 As an administrator, I want to be able to remove images. (Tested) - Seth 
+41. US 03.03.01 As an administrator, I want to be able to remove images. (Tested)
 
 42. US 03.06.01 As an administrator, I want to be able to browse images that are uploaded so I can remove them if necessary. (Tested)
 
