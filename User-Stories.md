@@ -83,7 +83,7 @@
 
 42. US 03.06.01 As an administrator, I want to be able to browse images that are uploaded so I can remove them if necessary. Tested - Kishan
 
-> 43. US 01.01.04 As an entrant, I want to filter events based on my interests and availability. (Untested)
+> 43. US 01.01.04 As an entrant, I want to filter events based on my interests and availability. (Untested) - Kishan
 
 44. US 01.05.05 As an entrant, I want to be informed about the criteria or guidelines for the lottery selection process. (Tested)
 
