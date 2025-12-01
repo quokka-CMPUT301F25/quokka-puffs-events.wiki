@@ -41,7 +41,7 @@
 
 > 21. US 02.05.03 As an organizer I want to be able to draw a replacement applicant from the pooling system when a previously selected applicant cancels or rejects the invitation. (Untested)
 
-> 22. US 02.07.02 As an organizer I want to send notifications to all selected entrants (Untested)
+> 22. US 02.07.02 As an organizer I want to send notifications to all selected entrants (Testing) (Seth)
 
 23. US 03.01.01 As an administrator, I want to be able to remove events. (Tested)
 
