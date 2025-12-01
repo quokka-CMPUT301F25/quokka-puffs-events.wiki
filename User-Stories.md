@@ -87,7 +87,8 @@
 
 44. US 01.05.05 As an entrant, I want to be informed about the criteria or guidelines for the lottery selection process. (Tested)
 
-## In Progress User Stories
-8. US 02.02.02 As an organizer I want to see on a map where entrants joined my event waiting list from. (Ky) (Se, Aa)
+45. US 02.02.02 As an organizer I want to see on a map where entrants joined my event waiting list from. (Ky) (Se, Aa) (Untested)
 
-9. US 02.02.03 As an organizer I want to enable or disable the geolocation requirement for my event. (Semi-Done: Needs confirmation)
+46. US 02.02.03 As an organizer I want to enable or disable the geolocation requirement for my event. (Untested)
+
+## In Progress User Stories
