@@ -1,5 +1,5 @@
 ## Complete User Stories
-1. **US 01.01.01 As an entrant, I want to join the waiting list for a specific event (Tested) - ERRORS**  (I didnt get any errors for this one, Seth)
+1. **US 01.01.01 As an entrant, I want to join the waiting list for a specific event (Tested) - ERRORS**  (I didnt get any errors for this one, Seth) - (Spencer Testing)
 
 2. US 01.01.02 As an entrant, I want to leave the waiting list for a specific event (Tested)
 
@@ -15,7 +15,7 @@
 
 8. US 01.04.01 As an entrant I want to receive notification when I am chosen to participate from the waiting list (when I "win" the lottery) (Tested)
 
-9. US 01.04.02 As an entrant I want to receive notification of when I am not chosen on the app (when I "lose" the lottery) (Tested)  - Kishan fixed it
+9. US 01.04.02 As an entrant I want to receive notification of when I am not chosen on the app (when I "lose" the lottery) (Tested)
 
 10. US 01.04.03 As an entrant I want to opt out of receiving notifications from organizers and admins (Tested)
 
