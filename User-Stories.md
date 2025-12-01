@@ -61,7 +61,7 @@
 
 31. US 02.06.03 As an organizer I want to see a final list of entrants who enrolled for the event. (Tested)
 
-> 32. US 01.05.04 As an entrant, I want to know how many total entrants are on the waiting list for an event. (Untested?) (Reanna - IN PROGRESS) 
+32. US 01.05.04 As an entrant, I want to know how many total entrants are on the waiting list for an event. (Tested) 
 
 33. US 02.02.01 As an organizer I want to view the list of entrants who joined my event waiting list (Tested)
 
