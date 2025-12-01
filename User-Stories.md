@@ -23,7 +23,7 @@
 
 12. US 01.05.02 As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event. (Tested) - Kishan
 
-> 13. **US 01.05.03 As an entrant I want to be able to decline an invitation when chosen to participate in an event. (Tested) - ERRORS**
+> 13. **US 01.05.03 As an entrant I want to be able to decline an invitation when chosen to participate in an event. (Tested) - ERRORS** - Kishan
 
 > 14. **US 01.07.01 As an entrant, I want to be identified by my device, so that I don't have to use a username and password. (Tested) - ERRORS**
 
