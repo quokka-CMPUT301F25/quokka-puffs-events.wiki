@@ -3,7 +3,7 @@
 ## Overview
 
 ***
-<img width="500" height="300" alt="UML_QUOKKA drawio" src="https://github.com/user-attachments/assets/de645afa-a02f-459e-a897-78d4da276557" />
+<img width="1000" height="700" alt="UML_QUOKKA drawio" src="https://github.com/user-attachments/assets/de645afa-a02f-459e-a897-78d4da276557" />
 
 Note: There is a legend at the bottom of the diagram to see all the connections
 
