@@ -272,8 +272,6 @@ Note: Red circles, mouse pointers, and similar will not be incorporated in the f
 ![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaFinalImages/OrganizerViewParticipants.png)
 
 
-![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaMockUps/ViewFinalParticipants.png)
-
 ![](https://github.com/quokka-CMPUT301F25/quokka-puffs-events/blob/main/doc/assets/Concepts/QuokkaFinalImages/OrganizerCreateNotification.png)
 
 
