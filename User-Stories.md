@@ -59,7 +59,7 @@
 
 30. US 02.06.02 As an organizer I want to see a list of all the cancelled entrants. (Tested) 
 
-> 31. US 02.06.03 As an organizer I want to see a final list of entrants who enrolled for the event. (Untested?) (Reanna - IN PROGRESS) 
+31. US 02.06.03 As an organizer I want to see a final list of entrants who enrolled for the event. (Tested)
 
 > 32. US 01.05.04 As an entrant, I want to know how many total entrants are on the waiting list for an event. (Untested?) (Reanna - IN PROGRESS) 
 
