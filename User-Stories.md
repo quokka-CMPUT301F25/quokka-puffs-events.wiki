@@ -55,7 +55,7 @@
 
 28. US 03.08.01 As an administrator, I want to review logs of all notifications sent to entrants by organizers. (Tested)
 
-> 29. US 02.06.01 As an organizer I want to view a list of all chosen entrants who are invited to apply. Untested?)(Reanna - IN PROGRESS) 
+29. US 02.06.01 As an organizer I want to view a list of all chosen entrants who are invited to apply. (Tested)
 
 > 30. US 02.06.02 As an organizer I want to see a list of all the cancelled entrants. (Untested?) (Reanna - IN PROGRESS) 
 
