@@ -27,7 +27,7 @@
 
 > 14. **US 01.07.01 As an entrant, I want to be identified by my device, so that I don't have to use a username and password. (Tested) - ERRORS**
 
-> 15. US 01.06.01 As an entrant I want to view event details within the app by scanning the promotional QR code. (Untested)
+15. US 01.06.01 As an entrant I want to view event details within the app by scanning the promotional QR code. (Tested Manually)
 
 16. US 02.01.01 As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app. (Tested)
 
@@ -87,7 +87,7 @@
 
 44. US 01.05.05 As an entrant, I want to be informed about the criteria or guidelines for the lottery selection process. (Tested)
 
-> 45. US 02.02.02 As an organizer I want to see on a map where entrants joined my event waiting list from. (Ky) (Se, Aa) (Untested)
+45. US 02.02.02 As an organizer I want to see on a map where entrants joined my event waiting list from. (Tested Manually)
 
 > 46. US 02.02.03 As an organizer I want to enable or disable the geolocation requirement for my event. (Untested)
 
