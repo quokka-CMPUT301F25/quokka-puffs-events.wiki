@@ -57,7 +57,7 @@
 
 29. US 02.06.01 As an organizer I want to view a list of all chosen entrants who are invited to apply. (Tested)
 
-> 30. US 02.06.02 As an organizer I want to see a list of all the cancelled entrants. (Untested?) (Reanna - IN PROGRESS) 
+30. US 02.06.02 As an organizer I want to see a list of all the cancelled entrants. (Tested) 
 
 > 31. US 02.06.03 As an organizer I want to see a final list of entrants who enrolled for the event. (Untested?) (Reanna - IN PROGRESS) 
 
