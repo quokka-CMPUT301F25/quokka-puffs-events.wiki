@@ -35,7 +35,7 @@
 
 18. US 02.03.01 As an organizer I want to OPTIONALLY limit the number of entrants who can join my waiting list. (Tested)
 
-> 19. US 02.05.01 As an organizer I want to send a notification to chosen entrants to sign up for events. (Untested)
+> 19. US 02.05.01 As an organizer I want to send a notification to chosen entrants to sign up for events. (Untested) - Kishan
 
 20. US 02.05.02 As an organizer I want to set the system to sample a specified number of attendees to register for the event. (Tested)
 
