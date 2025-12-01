@@ -19,7 +19,7 @@
 
 10. US 01.04.03 As an entrant I want to opt out of receiving notifications from organizers and admins (Tested)
 
-> 11. US 01.05.01 As an entrant I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up. (Untested) - kishan 
+> 11. US 01.05.01 As an entrant I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up. (Untested) - Kishan 
 
 12. US 01.05.02 As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event. (Tested) - Kishan
 
@@ -71,7 +71,7 @@
 
 36. US 02.07.01 As an organizer I want to send notifications to all entrants on the waiting list (Tested)
 
-> 37. US 02.06.05 As an organizer I want to export a final list of entrants who enrolled for the event in CSV format. (Untested?)
+> 37. US 02.06.05 As an organizer I want to export a final list of entrants who enrolled for the event in CSV format. 
 
 38. US 01.06.02 As an entrant I want to be able to be sign up for an event by from the event details. (Tested)
 
@@ -79,7 +79,7 @@
 
 > 40. US 02.07.03 As an organizer I want to send a notification to all cancelled entrants (Untested) - Kishan
 
-> 41. US 03.03.01 As an administrator, I want to be able to remove images. (Untested) - Kishan 
+> 41. US 03.03.01 As an administrator, I want to be able to remove images. (Untested) - Seth 
 
 42. US 03.06.01 As an administrator, I want to be able to browse images that are uploaded so I can remove them if necessary. (Tested)
 
