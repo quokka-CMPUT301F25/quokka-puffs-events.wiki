@@ -77,7 +77,7 @@
 
 39. US 02.06.04 As an organizer I want to cancel entrants that did not sign up for the event
 
-> 40. US 02.07.03 As an organizer I want to send a notification to all cancelled entrants
+40. US 02.07.03 As an organizer I want to send a notification to all cancelled entrants
 
 41. US 03.03.01 As an administrator, I want to be able to remove images.
 
@@ -89,6 +89,6 @@
 
 45. US 02.02.02 As an organizer I want to see on a map where entrants joined my event waiting list from.
 
-> 46. US 02.02.03 As an organizer I want to enable or disable the geolocation requirement for my event.
+46. US 02.02.03 As an organizer I want to enable or disable the geolocation requirement for my event.
 
 ## In Progress User Stories
